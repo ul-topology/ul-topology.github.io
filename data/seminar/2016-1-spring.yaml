@@ -1,0 +1,54 @@
+term: Spring
+year: 2016
+source: 'math.louisiana.edu/node/156 (Topology Seminar Archive), saved 2026-12-07'
+entries:
+  - date: 2016-01-22
+    title: 'An introduction to sheaf theory (with an eye towards stacks)'
+    speaker: 'Chris Rogers'
+
+  - date: 2016-01-29
+    title: 'An introduction to sheaf theory (with an eye towards stacks), part 2'
+    speaker: 'Chris Rogers'
+
+  - date: 2016-02-05
+    title: 'An introduction to sheaf theory (with an eye towards stacks), part 3'
+    speaker: 'Chris Rogers'
+
+  - date: 2016-02-12
+    note: 'No seminar this week.'
+
+  - date: 2016-02-19
+    title: 'Hopf algebroids over a commutative ring and groupoids'
+    speaker: 'Daniel Davis'
+
+  - date: 2016-02-26
+    title: 'Hopf algebroids, with a focus on their coproduct'
+    speaker: 'Daniel Davis'
+
+  - date: 2016-03-04
+    title: 'The amusement of the defining relations of a Hopf algebroid (after Miller and Ravenel)'
+    speaker: 'Daniel Davis'
+
+  - date: 2016-03-11
+    title: 'Hopf algebroids: their defining relations, morphisms between them, their comodules, and Ext groups'
+    speaker: 'Daniel Davis'
+
+  - date: 2016-03-18
+    title: 'The category of left comodules over a Hopf algebroid and its Ext groups'
+    speaker: 'Daniel Davis'
+
+  - date: 2016-04-08
+    title: 'An overview of Ehresmann''s theory of internal categories'
+    speaker: 'Chris Rogers'
+
+  - date: 2016-04-15
+    title: 'An overview of Ehresmann''s theory of internal categories, part 2'
+    speaker: 'Chris Rogers'
+
+  - date: 2016-04-22
+    title: 'Towards a fibrant replacement for a G-spectrum'
+    speaker: 'Daniel Davis'
+
+  - date: 2016-04-29
+    title: 'The canonical cosimplicial G-spectrum associated to the "coinduced G-spectrum triple" yields a fibrant object'
+    speaker: 'Daniel Davis'

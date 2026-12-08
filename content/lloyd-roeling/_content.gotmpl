@@ -1,0 +1,10 @@
+{{/* One page per topology edition, generated from data/lloyd-roeling/*.yaml.
+     Canceled editions (2005) stay in the data but get no page. */}}
+{{ range $key, $conf := (index hugo.Data "lloyd-roeling") }}
+  {{ if eq $conf.status "canceled" }}{{ continue }}{{ end }}
+  {{ $.AddPage (dict
+      "path" $key
+      "title" (printf "Lloyd Roeling Conference %s" $key)
+      "weight" (sub 3000 (int $key))
+      "params" (dict "year" $key)) }}
+{{ end }}

@@ -1,0 +1,104 @@
+year: 2009
+topic: 'Topology'
+dates: '30 October – 1 November 2009'
+status: 'held'
+organizers:
+  - 'Daniel Davis'
+  - 'Maciej Niebrzydowski'
+  - 'Vic Schneider'
+  - 'Roger Waggoner'
+  - 'Thelma West'
+sources:
+  - 'math.louisiana.edu/node/158 (Roeling Conference Archive), Wayback Machine capture of 2026-04-13'
+  - 'first notice posted to the ALGTOP-L mailing list by Daniel Davis, 2009-04-15 (organizers)'
+  - 'louisiana.edu/Academic/Sciences/MATH/roelingconf2009.html (2009 schedule page, last updated 2009-10-17), Wayback Machine capture of 2010-12-20'
+talks:
+  - date: 2009-10-30
+    time: '2:00–2:45'
+    speaker: 'Logan Hoehn'
+    affiliation: 'University of Toronto'
+    title: 'Chain Covers of Graphs'
+
+  - date: 2009-10-30
+    time: '3:00–3:45'
+    speaker: 'Dale Daniel'
+    affiliation: 'Lamar University'
+    title: 'The Role of Metric Compacta in the Hahn-Mazurkiewicz Problem'
+
+  - date: 2009-10-30
+    time: '4:00–4:45'
+    speaker: 'Wayne Lewis'
+    affiliation: 'Texas Tech University'
+    title: 'Atriodic Continua'
+
+  - date: 2009-10-30
+    time: '5:00–5:45'
+    speaker: 'Piotr Minc'
+    affiliation: 'Auburn University'
+    title: 'Tree-like Continua and the Mittag-Leffler Property of Sequences of Fundamental Groups'
+
+  - date: 2009-10-31
+    time: '8:30–9:15'
+    speaker: 'Krystyna Kuperberg'
+    affiliation: 'Auburn University'
+    title: 'Periodic Points Near an Adding Machine'
+
+  - date: 2009-10-31
+    time: '9:30–10:15'
+    speaker: 'Jim Rogers'
+    affiliation: 'Tulane University'
+    title: 'Arcs and Circles: Why Do We Like Them So Much?'
+
+  - date: 2009-10-31
+    time: '10:30–11:15'
+    speaker: 'Jim Yorke'
+    affiliation: 'University of Maryland'
+    title: 'The Topology of 1-Manifolds and Period Doubling Cascades'
+
+  - date: 2009-10-31
+    time: '11:30–12:15'
+    speaker: 'Sergio Macias'
+    affiliation: 'Instituto de Matematicas, Universidad Nacional Autonoma de Mexico'
+    title: 'More of n-fold Hyperspaces'
+
+  - date: 2009-10-31
+    time: '2:00–2:45'
+    speaker: 'Tom Ingram'
+    affiliation: 'Professor Emeritus, Missouri University of Science and Technology'
+    title: 'Inverse Limits with Set-valued Functions'
+
+  - date: 2009-10-31
+    time: '3:00–3:45'
+    speaker: 'Wlodek Kuperberg'
+    affiliation: 'Auburn University'
+    title: 'The Set of Packing and Covering Densities of Convex Disks'
+
+  - date: 2009-10-31
+    time: '4:00–4:45'
+    speaker: 'Michael Ching'
+    affiliation: 'University of Georgia'
+    title: 'Tate Spectra, Bimodules, and Calculus of Functors'
+
+  - date: 2009-11-01
+    time: '8:30–9:15'
+    speaker: 'Razvan Gelca'
+    affiliation: 'Texas Tech University'
+    title: 'Theta Functions and Knots'
+
+  - date: 2009-11-01
+    time: '9:30–10:15'
+    speaker: 'Marco Schlichting'
+    affiliation: 'Louisiana State University'
+    title: 'Grothendieck-Witt Groups and a Counter-Example to Invariance Under Derived Equivalences'
+
+  - date: 2009-11-01
+    time: '10:30–11:15'
+    speaker: 'Jozef Przytycki'
+    affiliation: 'George Washington University'
+    title: 'Skein Modules of 3-manifolds: From First Homology to Khovanov Homology'
+
+  - date: 2009-11-01
+    time: '11:30–12:15'
+    speaker: 'Paulo Lima-Filho'
+    affiliation: 'Texas A&M University'
+    title: 'The RO(G)-Graded Ring Structure on Bredon and Deligne Cohomology for Real Algebraic Curves'

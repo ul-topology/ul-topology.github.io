@@ -1,0 +1,12 @@
+{{ define "main" }}
+<h1>Lloyd Roeling Topology Conferences</h1>
+<p class="lead">The Lloyd Roeling UL Lafayette Mathematics Conference has been held since 1970, and rotates among algebra,
+applied mathematics, statistics, and topology. In the years below the focus was on topology, as was the canceled 2005 edition.</p>
+<ul class="years">
+{{- range .Pages.ByWeight }}
+  {{- $c := index (index hugo.Data "lloyd-roeling") (string .Params.year) }}
+  <li><a href="{{ .RelPermalink }}">{{ .Params.year }}</a>
+    <span class="count">{{ $c.dates }}{{ if eq $c.status "canceled" }} · canceled{{ end }}</span></li>
+{{- end }}
+</ul>
+{{ end }}

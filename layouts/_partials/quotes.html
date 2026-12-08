@@ -1,0 +1,13 @@
+{{- /* Curl the straight quotes in a run of plain text (no math). Context: dict "text" string
+       "first" bool. A quote after a space or an opening bracket (or at the very start, when
+       "first" is set) opens; any other closes or is an apostrophe. Returns a string. */ -}}
+{{- $p := .text -}}
+{{- if .first -}}
+  {{- $p = replaceRE `^"` "“" $p -}}
+  {{- $p = replaceRE `^'` "‘" $p -}}
+{{- end -}}
+{{- $p = replaceRE `([\s(\[])"` "$1“" $p -}}
+{{- $p = replaceRE `([\s(\[])'` "$1‘" $p -}}
+{{- $p = replace $p `"` "”" -}}
+{{- $p = replace $p "'" "’" -}}
+{{- return $p -}}

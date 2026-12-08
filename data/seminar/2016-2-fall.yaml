@@ -1,0 +1,36 @@
+term: Fall
+year: 2016
+source: 'math.louisiana.edu/node/97 (Topology Seminar), Wayback Machine capture of 2026-01-21'
+meeting: 'at 1:00 on Fridays in 208 Maxim Doucet Hall'
+entries:
+  - date: 2016-09-16
+    title: 'An introduction to infinity-categories and the example of small categories.'
+    speaker: 'Daniel Davis'
+
+  - date: 2016-09-23
+    title: 'Infinity-categories: more on the example of small categories and infinity-categorical versions of basic category-theoretic notions.'
+    speaker: 'Daniel Davis'
+
+  - date: 2016-09-30
+    title: 'Some examples of infinity-categorical concepts that build on category-theoretic notions.'
+    speaker: 'Daniel Davis'
+
+  - date: 2016-10-14
+    title: 'The notions of join and overcategory in the setting of infinity-categories.'
+    speaker: 'Daniel Davis'
+
+  - date: 2016-10-21
+    title: 'Simplicial nerves and the homotopy category of an infinity-category.'
+    speaker: 'Daniel Davis'
+
+  - date: 2016-10-28
+    title: 'The homotopy category of an infinity-category and a nicer formulation of it.'
+    speaker: 'Daniel Davis'
+
+  - date: 2016-11-04
+    title: 'Given an $\infty$-category $C$, there is an isomorphism $h(C) \to \pi(C)$ of categories.'
+    speaker: 'Daniel Davis'
+
+  - date: 2016-11-11
+    title: 'Given an $\infty$-category $C$, more on the category $\pi(C)$, and equivalences in $C$.'
+    speaker: 'Daniel Davis'

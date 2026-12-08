@@ -1,0 +1,63 @@
+term: Spring
+year: 2015
+source: 'math.louisiana.edu/node/156 (Topology Seminar Archive), saved 2026-12-07'
+meeting: 'Fridays at 1:00 in MDD 208'
+entries:
+  - date: 2015-02-06
+    note: 'No seminar due to the Mathematics Colloquium.'
+
+  - date: 2015-02-13
+    time: '10:00'
+    location: 'MDD 202'
+    title: 'An overview of Bousfield localization for spectra'
+    speaker: 'Daniel Davis'
+
+  - date: 2015-02-20
+    title: 'Finite-type invariants and Taylor towers for spaces of knots and links'
+    speaker: 'Robin Koytcheff'
+    affiliation: 'University of Victoria'
+    note: 'Mathematics Colloquium'
+    abstract: |-
+      Finite-type invariants (a.k.a. Vassiliev invariants) are an important class of knot invariants because they conjecturally approximate all knot invariants and hence distinguish any pair of knots. The Taylor tower for the space of knots is a sequence of spaces which comes from the functor calculus of Goodwillie and Weiss. This tower tries to approximate the space of knots, much like the Taylor series of a smooth function often approximates that function. These two different ideas can both be seen as vast generalizations of Gauss' linking number for a two-component link. In recent joint work with Budney, Conant, and Sinha, we establish that the Taylor tower yields additive finite-type invariants, improving upon a result of Volic. This work is related to joint work in progress with F. Cohen, Komendarczyk, and Shonkwiler on a conjecture of Koschorke about a certain link invariant.
+
+  - date: 2015-02-27
+    title: 'Part I: a little more on Bousfield localization; Part II: Lindner''s paper on Mackey functors'
+    speaker: 'Daniel Davis'
+
+  - date: 2015-03-06
+    title: 'A ''Mackey functor'' (which is a certain pair of functors) really is a functor!'
+    speaker: 'Daniel Davis'
+
+  - date: 2015-03-13
+    note: 'No seminar: The 2014 Lloyd Roeling Conference/2015 SRAC starts today.'
+
+  - date: 2015-03-20
+    title: 'More on Mackey functors: finishing Lindner''s theorem and the example for finite G-sets'
+    speaker: 'Daniel Davis'
+
+  - date: 2015-03-27
+    title: 'An Introduction to Sheaves'
+    speaker: 'Christopher Ryan'
+    abstract: |-
+      The notion of a sheaf is introduced, and some basic properties of sheaves are given along with the origins and motivation of sheaf theory.
+
+  - date: 2015-04-17
+    title: 'Motivic K-theory symmetric ring spectrum'
+    speaker: 'Youngsoo Kim'
+    affiliation: 'Tuskegee University'
+    abstract: |-
+      The construction of a motivic symmetric ring spectrum representing algebraic K-theory will be presented. We will discuss the associativity of the multiplicative structure, and also discuss how it can be solved using standard vector bundles.
+
+  - date: 2015-04-24
+    title: 'Modules and splittings'
+    speaker: 'Scott Bailey'
+    affiliation: 'Clayton State University'
+    abstract: |-
+      In this talk, we will discuss past, present, and future work in the classification of stable isomorphism classes of B-modules (where B is a sub-Hopf algebra of the Steenrod algebra). Past, present, and future applications to the splitting of the Tate spectra of $v_n$-periodic cohomology theories will also be discussed.
+
+  - date: 2015-05-01
+    title: 'Resolutions of the $K(2)$-local sphere spectrum'
+    speaker: 'Irina Bobkova'
+    affiliation: 'University of Rochester'
+    abstract: |-
+      Computing the stable homotopy groups of spheres is a long-standing problem in algebraic topology. I will begin by introducing the subject of chromatic homotopy theory which describes the homotopy of the p-local sphere spectrum S through a family of localizations $L_{K(n)}S$ with respect to Morava K-theories $K(n)$. I will discuss computational tools which arise from the theory of formal group laws and their deformations. Then I will specialize to the $K(2)$-local category and talk about finite resolutions of the $K(2)$-local sphere spectrum by a sequence of spectra and some recent computations.

@@ -1,0 +1,26 @@
+term: Fall
+year: 2024
+source: 'math.louisiana.edu/node/97 (Topology Seminar), Wayback Machine capture of 2026-01-21'
+meeting: '1:00–2:00 on Fridays in 208 Maxim Doucet Hall or on Zoom'
+contact: 'Robin Koytcheff'
+entries:
+  - date: 2024-10-25
+    title: 'Edge subdivision and L2-homology of certain right-angled Coxeter groups'
+    speaker: 'Kevin Schreve'
+    affiliation: 'LSU'
+    abstract: |-
+      Any flag simplicial complex determines a right-angled Coxeter group and a corresponding CAT(0) cubical complex on which the group acts geometrically. If the simplicial complex is a triangulation of a sphere, the corresponding cube complex is a manifold. I will discuss some recent computations of L2-homology groups of these cubical complexes in certain cases. Joint work with Grigori Avramidi and Boris Okun.
+
+  - date: 2024-11-15
+    title: 'Equivalences of higher dimensional categories'
+    speaker: 'Miika Tuominen'
+    affiliation: 'University of Virginia'
+    abstract: |-
+      In this talk we discuss relations between various notions of higher dimensional categories and their equivalences. We will use localizations in models of weak categories developed by Rezk to understand these structures.
+
+  - date: 2024-11-22
+    title: 'A geometric approach to cohomology'
+    speaker: 'Greg Friedman'
+    affiliation: 'Texas Christian University'
+    abstract: |-
+      Cohomology is often more useful than homology due to its ring structure, but the cost is a definition of cochains and cup products that is in many ways more algebraic than geometric. Additionally, the standard definition provides a cup product that is not (graded) commutative at the cochain level, but only after passing to cohomology. By contrast, Lipyanksiy's geometric cohomology, defined on smooth manifolds, takes a different approach, representing cochains geometrically by maps from manifolds with corners and providing a geometrically-defined graded commutative product via fiber products. In this case, the penalty is that the product is only defined when the representing maps are transverse. We will discuss recent work to fully flesh out the theory of geometric chains and cochains and their products, as well as recent and anticipated applications. Joint work with Anibal Medina-Mardones and Dev Sinha.

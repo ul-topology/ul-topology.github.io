@@ -1,0 +1,56 @@
+term: Fall
+year: 2019
+source: 'math.louisiana.edu/node/97 (Topology Seminar), Wayback Machine capture of 2026-01-21'
+meeting: '1:00–2:00 on Fridays in 208 Maxim Doucet Hall'
+entries:
+  - date: 2019-09-20
+    title: 'An introduction to factorization homology'
+    speaker: 'Robin Koytcheff'
+    abstract: |-
+      Factorization homology is a construction that takes a manifold and an $E_n$-algebra as an input and produces an algebraic object as output. The possible outputs include various structures in topology, algebra, and mathematical physics, such as the homology of a space, the Hochschild homology of an algebra, and certain observables in a TQFT. The construction essentially encodes global phenomena that can be built out of local ones. In this talk, I will explain what an $E_n$-algebra is and discuss some examples of factorization homology.
+
+  - date: 2019-09-27
+    title: 'Group Actions and Cogroup Coactions in ∞-topoi'
+    speaker: 'Jonathan Beardsley'
+    affiliation: 'Georgia Institute of Technology'
+    abstract: |-
+      In this talk, I will describe joint work with Maximilien Péroux on understanding Koszul duality in ∞-topoi. An ∞-topos is a particularly well behaved higher category that behaves like the category of compactly generated spaces. Particularly interesting examples of ∞-topoi are categories of simplicial sheaves on Grothendieck topologies. The main theorem of this work is that given a group object G of an ∞-topos, there is an equivalence of categories between the category of G-modules in that topos and the category of BG-comodules, where BG is the classifying object for G-torsors. In particular, given any pointed space X, the space of loops on X, denoted ΩX, can be lifted to a group object of any ∞-topos, so if X is in addition a connected space, there is an equivalence between objects of any ∞-topos with an ΩX-action, and objects with an X-coaction (where X is a coalgebra via the usual diagonal map). This is a generalization of the classical equivalence between G-spaces and spaces over BG for G a topological group.
+
+  - date: 2019-10-11
+    title: 'Learning Seminar: Factorization homology'
+
+  - date: 2019-10-18
+    title: 'Learning Seminar: Factorization homology'
+
+  - date: 2019-10-25
+    location: 'MDD 311'
+    title: 'Broken techniques for disappearing things'
+    speaker: 'Hiro Lee Tanaka'
+    affiliation: 'Texas State University'
+    abstract: |-
+      I will discuss stacks classifying families of broken lines and broken cycles. These stacks give new ways to organize algebraic structures, and have enticing applications to symplectic geometry. For example, in joint work with Jacob Lurie, we've shown that families of broken lines classify non-unital $A_\infty$ structures while giving a clear pathway to enrich Lagrangian Floer theory over spectra (which are more powerful invariants than chain complexes).
+
+  - date: 2019-11-01
+    title: 'An introduction to left Kan extensions'
+    speaker: 'Daniel Davis'
+    abstract: |-
+      Factorization homology can be defined as the left adjoint to a particular functor between "structured functor categories." This left adjoint is obtained by forming the "operadic left Kan extension." This is a "structured" version of the higher categorical left Kan extension, which is an extension of classical left Kan extensions, which are the 1-categorical gadgets that we study in this talk.
+
+  - date: 2019-11-08
+    title: 'Examples of left Kan extensions, a model for them, and right Kan extensions'
+    speaker: 'Daniel Davis'
+    abstract: |-
+      We unpack the title a little further: under hypotheses that are often satisfied, we give a colimit that yields the left Kan extension. Also, we briefly note the adjunction that can be viewed as the definition of right Kan extensions and, time permitting, we will present a few other facts about these gadgets.
+
+  - date: 2019-11-15
+    title: 'An isovariant Elmendorf''s theorem'
+    speaker: 'Sarah Yeakel'
+    affiliation: 'MSRI / UC Riverside'
+    abstract: |-
+      An isovariant map is an equivariant map which preserves isotropy groups. Isovariant maps show up in equivariant surgery theory and in other settings when homotopy theory is applied to geometry. For a finite group G, we will discuss a cofibrantly generated model structure on the category of G-spaces with isovariant maps, along with an isovariant version of Elmendorf's theorem and possible applications to questions in fixed point theory.
+
+  - date: 2019-11-22
+    title: 'Learning Seminar: Factorization homology'
+
+  - date: 2019-12-06
+    title: 'Learning Seminar: Factorization homology'

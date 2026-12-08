@@ -1,0 +1,39 @@
+term: Fall
+year: 2014
+source: 'math.louisiana.edu/node/156 (Topology Seminar Archive), saved 2026-12-07'
+meeting: 'Fridays at 1:00 in MDD 208'
+entries:
+  - date: 2014-09-19
+    title: 'Cohomology: A Mirror of Homotopy'
+    speaker: 'Agnes Beaudry'
+    affiliation: 'University of Chicago'
+    abstract: |-
+      The philosophy of chromatic homotopy theory is that the stable homotopy groups of the sphere $S$ can be reassembled from the homotopy groups of a family of spectra $L_{K(n)}S$. Roughly, $L_{K(n)}S$ is the $n$-th chromatic layer of $S$. There are spectral sequences whose input is the cohomology of a group, the Morava Stabilizer group, and whose output is the homotopy of the $n$-th chromatic layer. In this talk, I will illustrate how some of these spectral sequences mirror the homotopy groups of $L_{K(n)}S$ and of $S$.
+
+  - date: 2014-10-03
+    title: 'Model categories and the example of simplicial sets'
+    speaker: 'Daniel Davis'
+
+  - date: 2014-10-17
+    title: 'Model categories: some results and homotopy-theoretic maneuvers'
+    speaker: 'Daniel Davis'
+
+  - date: 2014-10-31
+    title: 'What is a simplicial category? A simplicial model category?'
+    speaker: 'Daniel Davis'
+
+  - date: 2014-11-07
+    title: 'Face maps, degeneracies, $\Delta[3]$, and left homotopy'
+    speaker: 'Daniel Davis'
+
+  - date: 2014-11-14
+    title: 'A canonical presentation of an arbitrary simplicial set and the example of $\Delta[2]$'
+    speaker: 'Daniel Davis'
+
+  - date: 2014-11-21
+    title: 'Cofibrant objects, projectives, and left homotopy'
+    speaker: 'Daniel Davis'
+
+  - date: 2014-12-05
+    title: 'Left homotopy in general and for simplicial sets, and Whitehead''s theorem'
+    speaker: 'Daniel Davis'

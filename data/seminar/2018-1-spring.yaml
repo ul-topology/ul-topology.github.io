@@ -1,0 +1,46 @@
+term: Spring
+year: 2018
+source: 'math.louisiana.edu/node/97 (Topology Seminar), Wayback Machine capture of 2026-01-21'
+meeting: 'at 1:00 on Fridays in 208 Maxim Doucet Hall'
+entries:
+  - date: 2018-01-26
+    title: 'Graph complexes, formality, and configuration space integrals for spaces of braids, part I'
+    speaker: 'Robin Koytcheff'
+    abstract: |-
+      This series of talks will culminate in a report on recent work joint with Komendarczyk and Volic, where we connect two integration-based approaches to the cohomology of spaces of braids. This first part will include an introduction to the configuration space of distinct points in Euclidean space, as well as the related braid groups. I will discuss the basic algebraic topology of these configuration spaces and some of the underlying geometric intuition.
+
+  - date: 2018-02-02
+    title: 'Graph complexes, formality, and configuration space integrals for spaces of braids, part II'
+    speaker: 'Robin Koytcheff'
+
+  - date: 2018-02-16
+    title: 'Graph complexes, formality, and configuration space integrals for spaces of braids, part III'
+    speaker: 'Robin Koytcheff'
+
+  - date: 2018-02-23
+    time: '1:30–2:30'
+    title: 'Graph complexes, formality, and configuration space integrals for spaces of braids, part IV'
+    speaker: 'Robin Koytcheff'
+    abstract: |-
+      I will continue to talk about cohomology of the space of loops in a space X, in terms of the bar construction on the cochains (or cohomology) of X. I will briefly discuss the notion of a Koszul algebra, as well as Chen’s iterated integrals for the case where X is a manifold. If time permits, I will begin discussing configuration space integrals and related cochain complexes of graphs.
+
+  - date: 2018-03-16
+    title: 'Graph complexes, formality, and configuration space integrals for spaces of braids, part V'
+    speaker: 'Robin Koytcheff'
+    abstract: |-
+      I will define Chen’s iterated integrals, which are a way of realizing the cohomology of the loop space of a manifold via differential forms. I will also discuss configuration space integrals. One variant of these was used to prove the formality (over the rationals) of configuration spaces. Another variant produces cohomology classes in spaces of knots and links. In joint work with Volic and Komendarczyk, we establish a relationship involving these three types of integrals.
+
+  - date: 2018-03-23
+    title: 'Homotopy fixed points for trivial group actions'
+    speaker: 'Daniel Davis'
+
+  - date: 2018-04-20
+    title: 'Goodwillie-Weiss manifold calculus'
+    speaker: 'Victor Turchin'
+    affiliation: 'Kansas State'
+    abstract: |-
+      The goal of this talk is to explain a bit more deeply an approach to studying embedding spaces which will be briefly mentioned in the Colloquium talk and which is called Goodwillie-Weiss calculus of functors.
+
+  - date: 2018-04-27
+    title: 'Another homotopy theory: the category of complete Segal spaces'
+    speaker: 'Daniel Davis'

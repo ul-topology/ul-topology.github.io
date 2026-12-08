@@ -1,0 +1,58 @@
+year: 2005
+edition: 'Thirty-Fifth Annual'
+topic: 'Topology'
+dates: '4–6 November 2005 (planned)'
+status: 'canceled'
+location: 'Maxim Doucet Hall, room 308 (planned)'
+contact: 'Thelma West'
+note: 'The 2005 conference was canceled due to Hurricane Katrina. The speakers and titles below are those announced on the conference page as of 17 September 2005.'
+sources:
+  - 'www.louisiana.edu/Academic/Sciences/MATH/conference.html, Wayback Machine capture of 2005-09-21'
+  - 'cancellation: anisette.ucs.louisiana.edu/Academic/Sciences/MATH/roelingconf.html, Wayback Machine capture of 2014-06-04'
+talks:
+  - speaker: 'Pat Gilmer'
+    affiliation: 'Louisiana State University'
+    title: 'Some topological applications of Integral TQFTs.'
+
+  - speaker: 'Gary Gruenhage'
+    affiliation: 'Auburn University'
+    title: 'Perfectly normal compacta'
+
+  - speaker: 'Tom Ingram'
+    affiliation: 'University of Missouri at Rolla'
+    title: 'Inverse Limits with Upper-semicontinuous Set-Valued Functions.'
+
+  - speaker: 'Krystyna Kuperberg'
+    affiliation: 'Auburn University'
+    title: 'Flows along wild arcs.'
+
+  - speaker: 'Jimmie Lawson'
+    affiliation: 'Louisiana State University'
+
+  - speaker: 'Wayne Lewis'
+    affiliation: 'Texas Tech University'
+    title: 'Characterizations of the pseudo-arc.'
+
+  - speaker: 'Sergio Macias'
+    affiliation: 'Universidad Nacional Autonoma de Mexico'
+    title: 'On absolute n-fold hyperspace suspensions of continua.'
+
+  - speaker: 'Sam Nadler'
+    affiliation: 'West Virginia University'
+
+  - speaker: 'Peter Nyikos'
+    affiliation: 'University of South Carolina'
+
+  - speaker: 'Jim Rogers'
+    affiliation: 'Tulane University'
+
+  - speaker: 'DeWitt Sumners'
+    affiliation: 'Florida State University'
+    title: 'Monte Carlo vs Experiment: DNA Knots Reveal Chiral Packing of DNA in Viral Phage Capsids'
+
+  - speaker: 'Jerry Vaughn'
+    affiliation: 'University of North Carolina at Greensboro'
+
+  - speaker: 'Phil Zenor'
+    affiliation: 'Auburn University'
+    title: 'On Continuously Urysohn Spaces'

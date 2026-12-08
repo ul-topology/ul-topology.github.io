@@ -1,0 +1,58 @@
+term: Fall
+year: 2011
+source: 'math.louisiana.edu/node/156 (Topology Seminar Archive), saved 2026-12-07'
+entries:
+  - date: 2011-09-02
+    title: 'On some Cayley type theorems'
+    speaker: 'Maciej Niebrzydowski'
+
+  - date: 2011-09-09
+    title: 'On some Cayley type theorems, part 2'
+    speaker: 'Maciej Niebrzydowski'
+
+  - date: 2011-09-16
+    title: 'Selfcoincidences of Mappings between Spheres'
+    speaker: 'Duane Randall'
+    affiliation: 'Loyola University, New Orleans'
+    abstract: |-
+      The concepts of loose and also loose by small deformation are defined for mappings between spheres. The relationship in certain dimensions between mappings which are loose, but not loose by small deformation, with the existence or non-existence of Kervaire invariant one elements will be explained.
+
+  - date: 2011-09-23
+    title: 'Discrete groups and manifolds in $S^2 \times R$'
+    speaker: 'Jozsef Z. Farkas'
+    abstract: |-
+      Thurston's geometrization conjecture played a crucial role for example in proving the Poincare conjecture. There are eight homogeneous simply connected geometries which give rise to compact three-manifolds. One of the simplest of the non-constant curvature ones is the space $S^2 \times R$, which as its name suggests, is the direct product of the sphere with the real line. Similarly to the "Euclidean strategy" we classify the crystallographic groups in $S^2 \times R$. We find 134 equivalence classes of space groups up to similarity. These in turn give rise to the 4 well-known compact manifolds admitting $S^2 \times R$ geometry.
+
+  - date: 2011-09-30
+    title: 'Obstruction theory for $E_\infty$ maps'
+    speaker: 'Niles Johnson'
+    affiliation: 'University of Georgia'
+    abstract: |-
+      We take an obstruction-theoretic approach to the question of algebraic structure on spectra. At its heart, this is an application of the Bousfield-Kan spectral sequence adapted for general operadic structure in a range of topological categories. This talk will focus on examples from rational homotopy theory which illustrate the obstructions to rigidifying homotopy algebra maps between differential graded algebras to strict algebra maps. In the topological context, these provide explicit examples of $H_\infty$ maps which cannot be rigidified to $E_\infty$ maps.
+
+  - date: 2011-10-07
+    title: 'An introduction to operads and algebras over operads'
+    speaker: 'Daniel Davis'
+
+  - date: 2011-10-14
+    title: 'Algebras over operads and some canonical examples'
+    speaker: 'Daniel Davis'
+
+  - date: 2011-10-28
+    title: '$S^2 \times R$ space groups: generalized Coxeter groups and ball packings'
+    speaker: 'Jozsef Farkas'
+
+  - date: 2011-11-04
+    title: 'Fibered categories, fibers, and groupoids'
+    speaker: 'Daniel Davis'
+
+  - date: 2011-11-11
+    title: 'Categories fibered in groupoids, monoids, and classifying spaces'
+    speaker: 'Daniel Davis'
+
+  - date: 2011-12-02
+    title: 'Profinite Groups and Discrete G-Sets'
+    speaker: 'Brian Hill'
+    role: 'graduate student'
+    abstract: |-
+      Some interactions between profinite groups and discrete G-sets will be explored. In addition, we will examine the sets of morphisms between discrete G-sets, as well as the Hom-set functor.

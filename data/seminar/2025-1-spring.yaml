@@ -1,0 +1,21 @@
+term: Spring
+year: 2025
+source: 'math.louisiana.edu/node/97 (Topology Seminar), Wayback Machine capture of 2026-01-21'
+meeting: '1:00–2:00 on Fridays in 208 Maxim Doucet Hall or on Zoom'
+contact: 'Robin Koytcheff'
+entries:
+  - date: 2025-02-21
+    title: 'Monoidal complete Segal spaces'
+    speaker: 'Valentina Zapata Castro'
+    affiliation: 'UVA'
+    abstract: |-
+      Viewing a monoid as a category with a single object allows us to encode the binary operation using the properties of composition and associativity inherent in any category. In this talk, we use this idea to explore the relationship between (∞,1)-categories with a monoidal structure and (∞,2)-categories with one object. This exploration relies on the model structure of simplicial and Θ₂-spaces. The talk is designed to be self-contained, requiring no prior knowledge of the aforementioned categories.
+
+  - date: 2025-05-02
+    time: '1:15–2:15'
+    title: 'Strongly overtwisted contact 3-manifolds'
+    speaker: 'Eduardo Fernández Fuertes'
+    abstract: |-
+      Overtwisted contact structures in three dimensions were introduced by Y. Eliashberg in his seminal 1989 paper and are characterized by the existence of a so-called overtwisted disk. One of their key properties is that two overtwisted contact structures are homotopic through contact structures if and only if they are homotopic through plane fields. However, the same is not true for the classification problem of families of overtwisted contact structures up to homotopy: T. Vogel (2018) exhibited a non-contractible loop of overtwisted contact structures on the 3-sphere that is contractible as a loop of plane fields.
+
+      In this talk, which will continue my colloquium talk from the previous day, I will introduce a new subclass of overtwisted contact structures in dimension three, called strongly overtwisted, for which the classification problem for families can indeed be reduced to the classification problem for families of plane fields. The main ideas behind these results are of an algebraic topological nature and will be highlighted.

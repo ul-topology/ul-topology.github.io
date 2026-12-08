@@ -1,0 +1,21 @@
+term: Fall
+year: 2026
+source: 'announcement emails to the department list'
+meeting: '1:00–2:00 on Fridays in 208 Maxim Doucet Hall'
+entries:
+  - date: 2026-09-25
+    title: 'Introduction to decomposition spaces and higher Segal spaces'
+    speaker: 'Philip Hackney'
+    source: 'announcement email of 2026-09-21'
+    abstract: |-
+      The d-Segal conditions of Dyckerhoff–Kapranov are certain exactness conditions on a simplicial space (or, more generally, a simplicial object in some other ∞-category). These come in both upper and lower variants, and lower 1-Segal spaces are nothing but usual Segal spaces, an up-to-homotopy version of categories. The case d=2 has received the lion's share of attention so far, and it turns out that 2-Segal spaces are the same thing as the independently-discovered "decomposition spaces" of Gálvez–Kock–Tonks. These 2-Segal spaces were designed to give categorified Hall algebra constructions, and have connections to algebraic K-theory via Waldhausen's S.-construction. Meanwhile decomposition spaces were designed for categorified algebraic combinatorics, and we'll give some hint of this, by describing a version of the incidence coalgebra construction for a discrete decomposition space, as well as functoriality.
+
+      This talk is intended as background for future talks in the algebra and topology seminars this year. In particular, a joint project with Lynd concerns the higher Segal conditions for "partial groups" in the sense of Chermak; this is also part of Dennaoui's PhD thesis. For a complementary introduction to decomposition spaces, see my 20 page survey: https://arxiv.org/abs/2409.19061
+
+  - date: 2026-11-06
+    title: 'Skein reduction and stabilization for the odd Khovanov spectra of T(2,m) ⊔ T(2,n)'
+    speaker: 'Krishnendu Kar'
+    affiliation: 'Louisiana State University'
+    source: 'announcement email of 2026-11-03'
+    abstract: |-
+      Lipshitz and Sarkar refined Khovanov homology to a stable homotopy type, and Sarkar, Scaduto and Stoffregen constructed an odd analogue. For split links the even spectrum is a smash product of the spectra of the pieces; the odd one is not. By work of Schütz and Rajapakse, the odd spectrum of $T(2,3)\sqcup T(2,3)$ contains a suspension of $\mathbb{CP}^2$, a summand not known in any even Khovanov spectrum. For $T(2,m)\sqcup T(2,n)$, each odd spectrum is a wedge of spheres and $\nu$ copies of $\Sigma^k\mathbb{CP}^2$, invisible to homology. Using the skein cofiber sequence, I will show that $\nu$ reduces to finitely many small links and stabilizes as $m,n$ grow; in particular, the $\mathbb{CP}^2$ summand persists for all $m,n\ge 3$.

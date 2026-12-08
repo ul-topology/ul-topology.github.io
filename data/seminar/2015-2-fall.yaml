@@ -1,0 +1,50 @@
+term: Fall
+year: 2015
+source: 'math.louisiana.edu/node/156 (Topology Seminar Archive), saved 2026-12-07'
+entries:
+  - date: 2015-09-04
+    title: 'Group actions on symmetric spectra and related adjunctions'
+    speaker: 'Daniel Davis'
+
+  - date: 2015-09-11
+    title: 'Symmetric spectra, their weak equivalences, and group actions'
+    speaker: 'Daniel Davis'
+
+  - date: 2015-09-18
+    title: 'The model structures on symmetric spectra and G-symmetric spectra'
+    speaker: 'Daniel Davis'
+
+  - date: 2015-09-25
+    title: 'Symmetric spectra: weak equivalences and the injective model structure on diagrams'
+    speaker: 'Daniel Davis'
+
+  - date: 2015-10-09
+    title: 'The Dold-Kan correspondence, Sullivan''s realization, and the Maurer-Cartan functor'
+    speaker: 'Chris Rogers'
+
+  - date: 2015-10-16
+    title: 'From the Dold-Kan correspondence to Sullivan''s realization functor'
+    speaker: 'Chris Rogers'
+
+  - date: 2015-10-23
+    title: 'Sullivan''s Realization Functor and a Brief Overview of Rational Homotopy Theory'
+    speaker: 'Chris Rogers'
+
+  - date: 2015-10-30
+    title: 'Sullivan''s realization functor and Sullivan models for spheres'
+    speaker: 'Chris Rogers'
+
+  - date: 2015-11-13
+    title: 'Diffeomorphism Stability and Codimension Four'
+    speaker: 'Curtis Pro'
+    affiliation: 'Notre Dame'
+    abstract: |-
+      A Riemannian manifold $M$ with a lower sectional curvature bound is an intrinsic metric space in which the metric satisfies certain comparison conditions. An Alexandrov space $X$, metrically, is like $M$, except it is not required to be smooth, or even a manifold. From the perspective of Riemannian geometry with a lower sectional curvature bound, Alexandrov geometry has the benefit of being able to realize certain metric configurations that aren't possible in the smooth category. In this talk, we'll describe how the differential structure of $M$ is "controlled" if $M$ is "metrically close" to certain Alexandrov spaces $X$. This is joint work with Fred Wilhelm.
+
+  - date: 2015-11-20
+    title: 'Simplicial model categories and their homotopy limits'
+    speaker: 'Daniel Davis'
+
+  - date: 2015-12-04
+    title: 'Simplicial model categories and the homotopy limit of diagrams in them'
+    speaker: 'Daniel Davis'

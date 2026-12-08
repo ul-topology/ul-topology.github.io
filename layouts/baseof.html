@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>{{ if .IsHome }}{{ site.Title }}{{ else }}{{ .Title }} · {{ site.Title }}{{ end }}</title>
+  <link rel="stylesheet" href="{{ "css/site.css" | relURL }}">
+  <script>
+    /* KaTeX is fetched only if the page has math the templates could not set themselves
+       (a span of class "tex", see _partials/math.html). Normally that is no page at all. */
+    document.addEventListener("DOMContentLoaded", function () {
+      var pieces = document.querySelectorAll(".tex");
+      if (!pieces.length) return;
+      var k = "https://cdn.jsdelivr.net/npm/katex@{{ site.Params.katexVersion }}/dist";
+      var css = document.createElement("link");
+      css.rel = "stylesheet"; css.href = k + "/katex.min.css";
+      document.head.appendChild(css);
+      function load(src, then) {
+        var js = document.createElement("script");
+        js.src = src; js.onload = then;
+        document.head.appendChild(js);
+      }
+      load(k + "/katex.min.js", function () {
+        load(k + "/contrib/auto-render.min.js", function () {
+          pieces.forEach(function (el) {
+            renderMathInElement(el, {
+              delimiters: [{ left: "$", right: "$", display: false }],
+              throwOnError: false
+            });
+          });
+        });
+      });
+    });
+  </script>
+  <script>
+    /* Arriving at a talk's anchor (e.g. from the speakers page) opens its abstract. */
+    function openTarget() {
+      var id = decodeURIComponent(location.hash.slice(1));
+      var el = id && document.getElementById(id);
+      var d = el && el.querySelector("details");
+      if (d) d.open = true;
+    }
+    document.addEventListener("DOMContentLoaded", openTarget);
+    window.addEventListener("hashchange", openTarget);
+  </script>
+</head>
+<body>
+  <header class="site">
+    <a class="brand" href="{{ "/" | relURL }}">UL Lafayette Topology Seminar</a>
+    <nav>
+      <a href="{{ "/" | relURL }}">Current</a>
+      <a href="{{ "seminar/" | relURL }}">Archive</a>
+      <a href="{{ "speakers/" | relURL }}">Speakers</a>
+      <a href="{{ "lloyd-roeling/" | relURL }}">LR Conference</a>
+    </nav>
+  </header>
+  <main>
+    {{ block "main" . }}{{ end }}
+  </main>
+</body>
+</html>

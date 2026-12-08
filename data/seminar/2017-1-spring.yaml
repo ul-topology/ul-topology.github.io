@@ -1,0 +1,17 @@
+term: Spring
+year: 2017
+source: 'math.louisiana.edu/node/97 (Topology Seminar), Wayback Machine capture of 2026-01-21'
+meeting: 'at 1:00 on Fridays in 208 Maxim Doucet Hall'
+entries:
+  - date: 2017-01-27
+    title: 'Genuine equivariant operads'
+    speaker: 'Luis Pereira'
+    affiliation: 'University of Virginia'
+    abstract: |-
+      A fundamental result in equivariant homotopy theory due to Elmendorf states that the homotopy theory of $G$-spaces, with w.e.s measured on all fixed points, is Quillen equivalent to the homotopy theory of $G$-coefficient systems in spaces, with w.e.s measured at each level of the system. Furthermore, Elmendorf's result is rather robust: suitable analogue results can be shown to hold for, among others, the categories of (topological) categories and operads. However, it has been known for some time that in the $G$-operad case such a result does not capture the "correct" notion of weak equivalence, a fact made particularly clear in recent work of Blumberg and Hill discussing a whole lattice of "commutative operads with only some norms" that are not distinguished at all by the notion of w.e. suggested above. In this talk I will talk about one piece of a current joint project with Peter Bonventre which aims at providing a more diagrammatic understanding of Blumberg and Hill's work using a notion of $G$-trees, which are a somewhat subtle generalization of the trees of Cisinski-Moerdijk-Weiss. More specifically, I will describe a new algebraic structure, which we dub a "genuine equivariant operad", which naturally arises from the study of $G$-trees and which we conjecture to be the analogue of coefficient systems in the "correct" analogue of Elmendorf's theorem for $G$-operads.
+
+  - date: 2017-02-03
+    note: 'No meeting'
+
+  - date: 2017-02-10
+    note: 'No meeting'

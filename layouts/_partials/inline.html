@@ -1,0 +1,25 @@
+{{- /* A run of text that may contain TeX between $…$ or \(…\). Context: string. Returns an HTML
+       string: math set by math.html; in the text between, straight quotes curled, URLs linked,
+       and everything escaped except the bare tags <i> <b> <sup> <sub> <span> and
+       <span class=name> (unquoted), which may be typed directly in the data.
+       Text with an odd number of dollar signs is only escaped and linked. */ -}}
+{{- $s := replaceRE `\\[()]` "$" . -}}
+{{- $parts := split $s "$" -}}
+{{- $link := `(https?://[^\s<]*[^\s<.,;:)])` -}}
+{{- $html := "" -}}
+{{- if eq (mod (len $parts) 2) 0 -}}
+  {{- $html = . | htmlEscape | replaceRE $link `<a href="$1">$1</a>` -}}
+{{- else -}}
+  {{- range $i, $p := $parts -}}
+    {{- if eq (mod $i 2) 0 -}}
+      {{- $t := partial "quotes.html" (dict "text" $p "first" (eq $i 0)) | htmlEscape -}}
+      {{- $t = replaceRE $link `<a href="$1">$1</a>` $t -}}
+      {{- $t = replaceRE `&lt;(/?(?:i|b|sup|sub|span))&gt;` "<$1>" $t -}}
+      {{- $t = replaceRE `&lt;span class=([a-z]+)&gt;` `<span class="$1">` $t -}}
+      {{- $html = print $html $t -}}
+    {{- else -}}
+      {{- $html = print $html (partial "math.html" $p) -}}
+    {{- end -}}
+  {{- end -}}
+{{- end -}}
+{{- return $html -}}

@@ -1,0 +1,5 @@
+{{- /* Plain text (possibly several paragraphs, possibly containing TeX) -> HTML paragraphs.
+       See inline.html for what happens inside each. */ -}}
+{{- range split . "\n\n" -}}
+<p>{{ partial "inline.html" . | safeHTML }}</p>
+{{- end -}}

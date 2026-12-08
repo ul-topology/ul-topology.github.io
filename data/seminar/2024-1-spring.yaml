@@ -1,0 +1,65 @@
+term: Spring
+year: 2024
+source: 'math.louisiana.edu/node/97 (Topology Seminar), Wayback Machine capture of 2026-01-21'
+meeting: '1:00–2:00 on Fridays in 208 Maxim Doucet Hall or on Zoom'
+contact: 'Robin Koytcheff'
+entries:
+  - date: 2024-01-19
+    format: 'zoom'
+    title: '2-holonomy representations via the Kontsevich integration map'
+    speaker: 'Matthew Jackson'
+    affiliation: 'University of Lille'
+    abstract: |-
+      The Knizhnik-Zamolodchikov connection is a very powerful tool in constructing representations of braid groups. We investigate a higher order version of this connection due to Komendarczyk, Koytcheff and Volic, and construct a representation of the path 2-groupoid of the configuration space of m points in R³ via the Kontsevich integration map. We show that this representation behaves nicely with respect to compositions of homotopies. This work was done during my internship at the University of Tokyo and Meiji University under the supervision of Toshitake Kohno.
+
+  - date: 2024-02-09
+    format: 'zoom'
+    title: 'A formalism for operadic structures with applications to Hopf algebras and $B_+$ operators'
+    speaker: 'Michael Monaco'
+    affiliation: 'Purdue University'
+    source: 'announcement email of 2024-02-06'
+    abstract: |-
+      In the first part of the talk, we will discuss how bimodules (functors of the form $G^{op} \times G \to C$) can be used to provide a satisfactory theory of operadic structures. In particular, we show that this approach has a natural analogue to the (Baez–Dolan) plus construction which leads to a convenient definition of so-called "algebras" over these operadic structures. We then describe some future work that builds upon this formalism and is motivated by the work of Connes and Kreimer. This includes showing that a particular kind of bimodule comonoid naturally admits a bialgebra structure and showing that $B_+$ operators have a natural formulation in terms of bimodule Hochschild cohomology.
+
+  - date: 2024-02-16
+    format: 'zoom'
+    title: 'Diagonal packing of links'
+    speaker: 'Fedor Manin'
+    affiliation: 'UC Santa Barbara'
+    source: 'announcement email of 2024-02-14'
+    abstract: |-
+      There has been a good deal of investigation into ropelength of knots and links: what is the length of 1-unit-thick rope needed to realize them? In a recent preprint, Michael Freedman, motivated by questions in topological topology, introduced the idea of forcing only some components of a link to be far apart. For example, one may take a link made up of n separated copies of a link and try to find a realization such that the two components of each Hopf link are 1 unit apart. Freedman showed that for the Hopf link, such a realization must take up at least log n space, but hypothesized that the true answer should be linear in n. In joint work with Elia Portnoy, we showed that log n is in fact sufficient for any link type. We also improved and generalized Freedman's lower bounds based on Milnor invariants.
+
+  - date: 2024-02-23
+    format: 'zoom'
+    title: 'FI-calculus, representation stability, and generalizations'
+    speaker: 'Kaya Arro'
+    affiliation: 'UC Riverside'
+    abstract: |-
+      Representation stability is a quality enjoyed by many functors (FI-modules) from the category of finite sets and injections (FI) to an category of modules that ensures that the symmetric group representations it determines eventually become "constant" in an appropriate sense.
+
+      In this talk, I'll discuss how the machinery of functor calculus allows one to extend this notion to the stable ∞-categorical world and provides tools for describing the behavior of FI-modules. Time permitting, I'll also discuss avenues for generalizing representation stability enabled by the functor calculus approach.
+
+  - date: 2024-03-01
+    location: 'MDD 208'
+    title: 'A Serre spectral sequence for moduli spaces of tropical curves'
+    speaker: 'Nir Gadish'
+    affiliation: 'University of Michigan'
+    abstract: |-
+      The moduli space of genus g tropical curves with n marked points is a fascinating topological space, with a combinatorial flavor and deep algebro-geometric meaning. In the algebraic world, forgetting the n marked points gives a fibration whose fibers are configuration spaces of a surface, and Serre's spectral sequence lets one compute the cohomology "in principle". In joint work with Bibby, Chan and Yun, we construct a surprising tropical analog of this spectral sequence, manifesting as a graph complex and featuring the cohomology of compactified configuration spaces on graphs.
+
+  - date: 2024-04-12
+    format: 'zoom'
+    title: 'Axioms for the category of finite-dimensional Hilbert spaces and linear contractions'
+    speaker: 'Matthew Di Meglio'
+    affiliation: 'University of Edinburgh'
+    abstract: |-
+      I will explain the motivation and main ideas behind recent joint work with Chris Heunen (arXiv:2401.06584) that characterises the category of finite-dimensional Hilbert spaces and linear contractions. The axioms are about simple category-theoretic structures and properties. In particular, they do not refer to norms, continuity, dimension, or real numbers. The proof is noteworthy for the new way that the scalars are identified as the real or complex numbers. Instead of resorting to Solèr’s theorem, which is an opaque result underpinning similar characterisations of other categories of Hilbert spaces, suprema of bounded increasing sequences of scalars are explicitly constructed using directed colimits of contractions. To keep the talk accessible, I will not assume prior familiarity with dagger categories, instead introducing the relevant concepts as needed.
+
+  - date: 2024-04-26
+    format: 'zoom'
+    title: 'A product operation on disk fiber bundles, and a configuration space with mouse diagrams'
+    speaker: 'Xujia Chen'
+    affiliation: 'Harvard University'
+    abstract: |-
+      In this talk we will be concerned with smooth, framed fiber bundles whose fibers are the standard d-dimensional disk, trivialized along the boundary. "Kontsevich's characteristic classes" are invariants defined for these bundles: given such a bundle $\pi:E \to B$, we can associate to it a collection of cohomology classes in $H^*(B)$. On the other hand, there is a "bracket operation" for these bundles defined by Sander Kupers: namely, given two such bundles $\pi_1$ and $\pi_2$ as input, we can output a "bracket bundle" $[\pi_1,\pi_2]$. I will talk about this bracket bundle construction and a formula relating the Kontsevich's classes of $[\pi_1,\pi_2]$ with those of $\pi_1$ and $\pi_2$. The main input of the proof is a new but very natural configuration space generalizing the Fulton-MacPherson configuration spaces. This is a work in progress joint with Robin Koytcheff and Sander Kupers.

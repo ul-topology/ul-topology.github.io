@@ -1,0 +1,78 @@
+term: Fall
+year: 2018
+source: 'math.louisiana.edu/node/97 (Topology Seminar), Wayback Machine capture of 2026-01-21'
+meeting: '1:00–2:00 on Fridays in 208 Maxim Doucet Hall'
+entries:
+  - date: 2018-08-31
+    title: 'A complete definition of $E_\infty$ ring spaces, pt. I: $E_\infty$ spaces'
+    speaker: 'Daniel Davis'
+
+  - date: 2018-09-14
+    title: 'A complete definition of $E_\infty$ ring space, pt. II'
+    speaker: 'Daniel Davis'
+
+  - date: 2018-09-21
+    title: 'Spaces over operad pairs and the special case of $E_\infty$ ring spaces'
+    speaker: 'Daniel Davis'
+
+  - date: 2018-09-28
+    title: 'Spaces over operad pairs: the final leg in their definition and a few examples'
+    speaker: 'Daniel Davis'
+    abstract: |-
+      Building on the three previous talks, we give the definition of a space over an operad pair, which enables us to complete the definition of an $E_\infty$ ring space. Then we give several examples of operad pairs and what algebraic structures on spaces these yield. Time permitting, the next goal is to understand how symmetric bimonoidal categories give $E_\infty$ ring spaces in a canonical way.
+
+  - date: 2018-10-12
+    title: 'The state of the art on a few problems in chromatic homotopy theory'
+    speaker: 'Daniel Davis'
+
+  - date: 2018-10-26
+    title: 'Manifold-theoretic $E_n$ operads'
+    speaker: 'Robin Koytcheff'
+    abstract: |-
+      An $E_n$ operad is an operad equivalent to the little n-disks operad. I will begin by recalling the definition of the little disks operad. The Fulton—Macpherson operad and Kontsevich operad are two $E_n$ operads, both of which can be defined via a manifold-theoretic compactification of the configuration space of points in n-dimensional space. I will discuss this compactification, the operad structure maps, and some applications.
+
+  - date: 2018-11-02
+    title: 'Homotopy theory of algebras over operads'
+    speaker: 'Dmitri Pavlov'
+    affiliation: 'Texas Tech University'
+    abstract: |-
+      Suppose O is an operad in simplicial sets, chain complexes, motivic spectra, etc. Consider the category $Alg_O$ of algebras over this operad equipped with degreewise weak equivalences. We are interested in the following questions:
+
+      1) Under what conditions on O does $Alg_O$ present the "homotopically correct" category of algebras over an operad (e.g., in the sense of $\infty$-categories)?
+
+      2) Under what conditions on O does $Alg_O$ possess a model structure?
+
+      3) Under what conditions on O and O' does a weak equivalence $O \to O'$ induce a Quillen equivalence $Alg_O \to Alg_{O'}$?
+
+      We provide a complete answer to 1) and 3) in terms of an if-and-only-if criterion that is easy to verify in practice, and we also give a sufficient condition for 2) that is applicable to all known practical examples. Our criteria work in abstract monoidal model categories, such as simplicial sets, chain complexes, motivic spectra, topological spaces, and many others. Our work espouses the yoga of "synthetic" model category theory, which postulates that model structures and their properties can be most easily established inductively by tracing the construction of the category under consideration step-by-step, as opposed to constructing model structures directly in one step.
+
+      The above is joint work with Jakob Scholbach (Muenster). If time permits, I will also discuss the case of coalgebras over operads, as well as Leinster-style homotopy algebras over operads.
+
+  - date: 2018-11-09
+    title: 'Configuration spaces as weak operads'
+    speaker: 'Philip Hackney'
+    abstract: |-
+      Two weeks ago, Robin Koytcheff told us one can compactify configuration spaces to yield an $E_n$ operad. In this talk, I'll explain how configuration spaces can be considered directly as (a part of) an "operad up-to-homotopy." The beginning of the talk will be a brief introduction to the dendroidal objects of Moerdijk & Weiss. This talk is based on arXiv:1707.05027.
+
+  - date: 2018-11-16
+    title: 'Cellular $E_2$-algebras and the unstable homology of mapping class groups'
+    speaker: 'Alexander Kupers'
+    affiliation: 'Harvard University'
+    abstract: |-
+      We discuss joint work with Soren Galatius and Oscar Randal-Williams on the application of higher-algebraic techniques to classical questions about the homology of mapping class groups. This uses a new "multiplicative" approach to homological stability – in contrast to the "additive" one due to Quillen – which has the advantage of providing information outside of the stable range.
+
+  - date: 2018-11-30
+    title: 'Transfer Maps and a Perfect Pairing of Spectra'
+    speaker: 'Thomas Credeur'
+    abstract: |-
+      Let G be a profinite group. Given any discrete G-spectrum X and a closed subgroup K of G, one can form the homotopy fixed point spectrum $X^{hK}$. Given an open subgroup K of G and an open subgroup H of K, there is a "wrong way" map in the stable homotopy category, the transfer map from $X^{hH}$ to $X^{hK}$. Using these maps we can construct a transfer map from $E_n^{hU}$ to $E_n^{hG_n}$, where $G_n$ is the Morava stabilizer group and $E_n$ is a Lubin-Tate spectrum. The transfer maps can then be used to construct a perfect pairing in the homotopy category. As a consequence of this perfect pairing, we will see that $E_n^{hU}$ is self dual.
+
+  - date: 2018-12-14
+    time: '2:45–3:45'
+    title: 'Dependent paths in homotopy type theory'
+    speaker: 'Jonathan Steven Prieto Cubides'
+    affiliation: 'University of Bergen'
+    role: 'Informatics PhD student'
+    slides: 'https://userweb.ucs.louisiana.edu/~dxd0799/slides.pdf'
+    abstract: |-
+      We introduce some basic notions about HoTT to talk about dependent paths. We show a joint work with Marc Bezem that gives us two proofs about the geometrical intuition in HoTT behind the dependent paths, also called pathovers, which has been only mentioned but not proved before. We type-check in Agda the proofs and show some lemmas for the second one that makes a shorter proof.

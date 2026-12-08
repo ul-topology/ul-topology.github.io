@@ -1,0 +1,48 @@
+term: Fall
+year: 2013
+source: 'math.louisiana.edu/node/156 (Topology Seminar Archive), saved 2026-12-07'
+meeting: 'Fridays at 11:00 in MDD 311'
+entries:
+  - date: 2013-09-13
+    title: 'How do we regard a set of interesting morphisms in a category as being isomorphisms?'
+    speaker: 'Daniel Davis'
+
+  - date: 2013-09-20
+    title: 'The homotopy category of a homotopical category'
+    speaker: 'Daniel Davis'
+
+  - date: 2013-09-27
+    title: 'A presentation of the morphisms in a homotopy category by type'
+    speaker: 'Daniel Davis'
+
+  - date: 2013-10-04
+    title: 'A 3-arrow calculus for a homotopical category and saturation'
+    speaker: 'Daniel Davis'
+
+  - date: 2013-10-18
+    title: 'Boolean spaces'
+    speaker: 'Maciej Niebrzydowski'
+
+  - date: 2013-10-25
+    title: 'Representation theorems for Boolean algebras'
+    speaker: 'Maciej Niebrzydowski'
+
+  - date: 2013-11-01
+    title: 'A homotopical version of uniqueness in a category'
+    speaker: 'Daniel Davis'
+
+  - date: 2013-11-08
+    note: 'Lloyd Roeling Topology Conference'
+
+  - date: 2013-11-15
+    title: 'On poset polynomials'
+    speaker: 'Maciej Niebrzydowski'
+
+  - date: 2013-11-22
+    title: 'Boolean quotients and Boolean derivatives'
+    speaker: 'Maciej Niebrzydowski'
+
+  - date: 2013-12-06
+    title: 'Continuous group cohomology of discrete G-modules and $\delta$-functors'
+    speaker: 'Vojislav Petrovic'
+    role: 'graduate student'

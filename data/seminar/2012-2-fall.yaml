@@ -1,0 +1,55 @@
+term: Fall
+year: 2012
+source: 'math.louisiana.edu/node/156 (Topology Seminar Archive), saved 2026-12-07'
+meeting: 'Fridays at noon in MDD 214'
+entries:
+  - date: 2012-09-07
+    title: 'Entropic operations in knot theory'
+    speaker: 'Maciej Niebrzydowski'
+
+  - date: 2012-09-14
+    title: 'The Cuntz semigroup of low dimensional spaces'
+    speaker: 'Leonel Robert'
+    abstract: |-
+      I will first define the Cuntz semigroup of a topological space (this object is of interest to C*-algebraists). I'll then describe the Cuntz semigroup for spaces of dimensions 0,1,2, and 3.
+
+  - date: 2012-09-21
+    location: 'MDD 311'
+    title: 'Progress on the "Hit Problem"'
+    speaker: 'Shaun Ault'
+    affiliation: 'Valdosta State University'
+
+  - date: 2012-09-28
+    title: 'An introduction to nonabelian continuous cohomology'
+    speaker: 'Daniel Davis'
+
+  - date: 2012-10-05
+    title: 'A non-short, but not long, exact sequence in nonabelian continuous cohomology'
+    speaker: 'Daniel Davis'
+
+  - date: 2012-10-19
+    title: 'How does one build a Thom spectrum?'
+    speaker: 'Daniel Davis'
+
+  - date: 2012-10-26
+    title: 'An introduction to tolerance space theory'
+    speaker: 'Maciej Niebrzydowski'
+
+  - date: 2012-11-02
+    title: 'Finite geometries'
+    speaker: 'Vic Schneider'
+
+  - date: 2012-11-09
+    title: 'Bicomplex from degenerate elements of a weak simplicial module'
+    speaker: 'Jozef Przytycki'
+    affiliation: 'The George Washington University'
+    abstract: |-
+      Knot Theory motivated homology of quandles and racks, these in turn motivated the speaker to introduce distributive homology and to show that they can be described by a weak simplicial module. The degenerate part is not acyclic, however, it splits and its (right handed) filtration leads to a bicomplex, which is very approachable in the case of distributive homology.
+
+  - date: 2012-11-16
+    title: 'Some remarks on differential groupoids'
+    speaker: 'Maciej Niebrzydowski'
+
+  - date: 2012-11-30
+    title: 'Finite geometries, part 2'
+    speaker: 'Vic Schneider'

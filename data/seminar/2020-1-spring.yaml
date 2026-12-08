@@ -1,0 +1,22 @@
+term: Spring
+year: 2020
+source: 'math.louisiana.edu/node/97 (Topology Seminar), Wayback Machine capture of 2026-01-21'
+meeting: '1:00–2:00 on Fridays in 208 Maxim Doucet Hall'
+entries:
+  - date: 2020-01-31
+    title: 'Pre-Talbot Seminar I: an example of ambidexterity in chromatic homotopy theory'
+    speaker: 'Daniel Davis'
+    abstract: |-
+      In unpublished and transformative work, Hopkins and Lurie developed and studied a phenomenon known as ambidexterity (expressed in the framework of infinity-categories): when ambidexterity occurs, a certain limit of a diagram of a particular type of spectra is equivalent to a colimit of the same diagram. We will give an example of ambidexterity that was known before the work of Hopkins-Lurie, and time permitting, we will discuss a relationship of this kind of example to work in a paper in preparation by Thomas Credeur, Drew Heard, and Davis.
+
+  - date: 2020-02-07
+    title: 'Pre-Talbot Seminar II: another (pre-)example of ambidexterity and the theorem itself'
+    speaker: 'Daniel Davis'
+    abstract: |-
+      Last time, we gave a contemporary presentation of the main result of Hovey-Sadofsky and an application of it in a paper of Behrens, which we generalized (just an exercise). In this talk, we give another application of it that is used in Credeur-Davis-Heard (in preparation) and we consider an interesting pattern that appears in a corollary of that work's main result. We present the ambidexterity theorem and possibly make some comments about BG and the simplicial replacement of a diagram of K(n)-local spectra.
+
+  - date: 2020-02-14
+    title: 'Pre-Talbot Seminar III: considering the finite group case of ambidexterity further'
+    speaker: 'Daniel Davis'
+    abstract: |-
+      Let K be a finite group and X a K(n)-local spectrum upon which K acts. We review the "naive definition" of the morphism $\rho : BK \rightarrow Sp_{K(n)}$ that is associated to X. The speaker hasn't yet nailed down the exact content of the rest of the talk, but possible topics include using cosimplicial replacement to understand the homotopy fixed point spectrum, noting its relationship to BK, using simplicial replacement as a way to present the homotopy orbit spectrum, and noting relationships between these two replacements as a way of making this case of ambidexterity a little less mysterious.

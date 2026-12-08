@@ -1,0 +1,76 @@
+term: Spring
+year: 2008
+source: 'math.louisiana.edu/node/156 (Topology Seminar Archive), saved 2026-12-07'
+meeting: 'Mondays at 3 p.m. in MDD 214'
+links:
+  - label: 'Original seminar page'
+    url: 'https://userweb.ucs.louisiana.edu/~dxd0799/topologyseminar.html'
+entries:
+  - date: 2008-01-28
+    title: 'Inverse limits of spaces and their homotopy limits, with an eye on examples in continuum theory'
+    speaker: 'Daniel Davis'
+
+  - date: 2008-02-11
+    title: 'Beginning steps in understanding the relationship between algebraic geometry and complex-oriented cohomology theories'
+    speaker: 'Daniel Davis'
+
+  - date: 2008-02-18
+    title: 'Quandles, racks, and related knot invariants'
+    speaker: 'Maciej Niebrzydowski'
+
+  - date: 2008-02-25
+    title: 'Quandle homology theories and their connection with geometry of knots'
+    speaker: 'Maciej Niebrzydowski'
+
+  - date: 2008-03-03
+    title: 'Topological groups'
+    speaker: 'Vic Schneider'
+
+  - date: 2008-03-10
+    title: 'Topological groups, part two'
+    speaker: 'Vic Schneider'
+
+  - date: 2008-03-17
+    title: 'The homological algebra of the continuous cohomology of topological groups increases as one restricts to profinite groups'
+    speaker: 'Daniel Davis'
+
+  - date: 2008-03-31
+    title: 'Three basic examples employing inverse limits, Part I'
+    speaker: 'Thelma West'
+    abstract: |-
+      Inverse limits have appeared in various ways in the seminar, but no speaker has yet really dug into the interior of an inverse limit of topological spaces and really unpacked its meaning in a particular situation. One of the purposes of this talk (and the sequel on April 21st) is to give graduate students a better feel for inverse limits.
+
+  - date: 2008-04-07
+    title: 'The Fixed Point Property'
+    speaker: 'Roger Waggoner'
+
+  - date: 2008-04-14
+    title: 'The Nielsen number'
+    speaker: 'Roger Waggoner'
+
+  - date: 2008-04-21
+    title: 'Three basic examples employing inverse limits, Part II'
+    speaker: 'Thelma West'
+
+  - date: 2008-04-28
+    title: 'Higher Grothendieck-Witt groups in Algebra and Topology'
+    speaker: 'Marco Schlichting'
+    affiliation: 'Louisiana State University'
+    abstract: |-
+      I will motivate the study of higher Grothendieck-Witt groups (alias hermitian K-groups) of rings and schemes with two examples from topology — cobordism categories of certain 4 manifolds (due to Giansiracusa) and an algebraic reinterpretation of 8-fold real Bott periodicity (due to Karoubi). Then I will explain a recent result of mine concerning the local-global behavior of those groups.
+
+  - date: 2008-05-05
+    title: 'A brief statement of the definition of elliptic spectrum (related to Q(2) - from the last result of Daniel''s colloquium)'
+    speaker: 'Daniel Davis'
+    note: 'Part one (5 minutes)'
+
+  - date: 2008-05-05
+    title: 'Elliptic curves, their associated abelian groups, and points of finite order'
+    speaker: 'Matthew Lennon'
+    role: 'graduate student'
+    note: 'Part two (a 25-minute talk)'
+
+  - date: 2008-05-05
+    title: 'The Nielsen number and the Jiang subgroup'
+    speaker: 'Roger Waggoner'
+    note: 'Part three (a 35-minute talk)'

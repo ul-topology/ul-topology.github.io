@@ -1,0 +1,8 @@
+baseURL = "/"
+title = "UL Lafayette Topology Seminar"
+locale = "en-us"
+relativeURLs = true
+disableKinds = ["taxonomy", "term", "rss"]
+
+[params]
+  katexVersion = "0.16.11"

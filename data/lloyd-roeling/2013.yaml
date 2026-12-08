@@ -1,0 +1,153 @@
+year: 2013
+topic: 'Topology'
+dates: '8–10 November 2013'
+status: 'held'
+location: 'Maxim Doucet Hall, room 208'
+organizers:
+  - 'Daniel G. Davis'
+  - 'Maciej Niebrzydowski'
+sources:
+  - 'math.louisiana.edu/node/158 (Roeling Conference Archive), Wayback Machine capture of 2026-04-13'
+  - 'anisette.ucs.louisiana.edu/Academic/Sciences/MATH/roelingconf.html, Wayback Machine capture of 2014-06-04'
+talks:
+  - date: 2013-11-08
+    time: '1:30–2:20'
+    speaker: 'Duane Randall'
+    affiliation: 'Loyola University New Orleans'
+    kind: 'main'
+    title: 'Homotopy spheres'
+
+  - date: 2013-11-08
+    time: '2:35–3:25'
+    speaker: 'Seiichi Kamada'
+    affiliation: 'Osaka City University'
+    kind: 'main'
+    title: 'A chart description of simple or regular surface braids'
+
+  - date: 2013-11-08
+    time: '3:40–4:30'
+    speaker: 'Ethan Devinatz'
+    affiliation: 'University of Washington'
+    kind: 'main'
+    title: 'Higher multiplicative structures on small ring spectra'
+
+  - date: 2013-11-08
+    time: '4:45–5:35'
+    speaker: 'Scott Carter'
+    affiliation: 'University of South Alabama'
+    kind: 'main'
+    title: 'Knotted foams, their isotopy moves, and invariants'
+
+  - date: 2013-11-09
+    time: '8:30–9:10'
+    speaker: 'Sam Nelson'
+    affiliation: 'Claremont McKenna College'
+    kind: 'main'
+    title: 'Augmented biracks and their homology'
+
+  - date: 2013-11-09
+    time: '9:20–10:10'
+    speaker: 'Robert Bruner'
+    affiliation: 'Wayne State University'
+    kind: 'main'
+    title: 'Idempotents, localizations and Picard groups of A(1)-modules'
+
+  - date: 2013-11-09
+    time: '10:20–11:00'
+    speaker: 'Radmila Sazdanovic'
+    affiliation: 'North Carolina State University'
+    kind: 'main'
+    title: 'Categorification: chromatic homology and graph configuration spaces'
+
+  - date: 2013-11-09
+    time: '11:10–11:50'
+    speaker: 'Jeremy Brazas'
+    affiliation: 'Georgia State University'
+    kind: 'main'
+    title: 'Topological fundamental groups and open subgroup theorems'
+
+  - date: 2013-11-09
+    time: '1:30–2:10'
+    speaker: 'Naoko Kamada'
+    affiliation: 'Nagoya City University'
+    kind: 'main'
+    title: 'Partial writhes of a twisted knot'
+
+  - date: 2013-11-09
+    time: '2:20–3:10'
+    speaker: 'Takeshi Torii'
+    affiliation: 'Okayama University'
+    kind: 'main'
+    title: 'Comparison of power operations in Morava E-theories'
+
+  - date: 2013-11-09
+    time: '3:20–4:10'
+    speaker: 'Masahico Saito'
+    affiliation: 'University of South Florida'
+    kind: 'main'
+    title: 'Genus ranges of four-regular rigid vertex graphs'
+
+  - date: 2013-11-09
+    time: '4:20–4:35'
+    speaker: 'Shaun Ault'
+    affiliation: 'Valdosta State University'
+    kind: 'short'
+    title: 'Bott periodicity in the hit problem'
+
+  - date: 2013-11-09
+    time: '4:42–4:57'
+    speaker: 'Changsong Li'
+    affiliation: 'University of Texas at Dallas'
+    kind: 'short'
+    title: 'Kauffman states of generalized crossing'
+
+  - date: 2013-11-09
+    time: '5:04–5:19'
+    speaker: 'Kate Kearney'
+    affiliation: 'Louisiana State University'
+    kind: 'short'
+    title: 'Stable concordance genus'
+    slides: 'https://web02.gonzaga.edu/faculty/kearney/talks/ULL2013.pdf'
+
+  - date: 2013-11-09
+    time: '5:26–5:41'
+    speaker: 'Peter Oman'
+    affiliation: 'Southeast Missouri State University'
+    kind: 'short'
+    title: 'Orthogonal calculus and O(n)-spectra'
+
+  - date: 2013-11-09
+    time: '5:48–6:03'
+    speaker: 'Jing Wang'
+    affiliation: 'George Washington University'
+    kind: 'short'
+    title: 'Homology of a small category with functor coefficients: motivation and examples'
+
+  - date: 2013-11-10
+    time: '8:30–9:10'
+    speaker: 'Mieczyslaw Dabkowski'
+    affiliation: 'University of Texas at Dallas'
+    kind: 'main'
+    title: 'Kauffman bracket skein module of $S^1$-bundle over 2-punctured disk'
+
+  - date: 2013-11-10
+    time: '9:20–10:10'
+    speaker: 'Józef Przytycki'
+    affiliation: 'George Washington University, UG, and UMCP'
+    kind: 'main'
+    title: 'Cocycle invariants of codimension 2 embeddings of manifolds'
+
+  - date: 2013-11-10
+    time: '10:20–11:10'
+    speaker: 'Clark Barwick'
+    affiliation: 'MIT'
+    kind: 'main'
+    title: 'Multiplicative structures on K-theory and a Barratt-Priddy-Quillen Theorem'
+
+  - date: 2013-11-10
+    time: '11:20–12:00'
+    speaker: 'Andrew Salch'
+    affiliation: 'Wayne State University'
+    kind: 'main'
+    title: 'Arithmetic classification of finite odd-primary E(1)-local spectra'
+    slides: 'https://userweb.ucs.louisiana.edu/~dxd0799/arithmetic_e1_talk_1.pdf'

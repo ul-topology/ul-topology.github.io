@@ -1,0 +1,42 @@
+term: Fall
+year: 2023
+source: 'math.louisiana.edu/node/97 (Topology Seminar), Wayback Machine capture of 2026-01-21'
+meeting: '1:15–2:15 on Fridays in 208 Maxim Doucet Hall or on Zoom'
+contact: 'Daniel Davis'
+entries:
+  - date: 2023-09-22
+    title: 'Using the resolution of the Telescope Conjecture as a drop-off point for an introduction to Jannsen''s continuous group cohomology, I'
+    speaker: 'Daniel Davis'
+    affiliation: 'UL Lafayette'
+    abstract: |-
+      About 45 years ago, Doug Ravenel formulated the Telescope Conjecture, which consists of a claim for each pair (n, p), where n is a natural number and p is a prime. Around 1980, the conjecture was proved whenever n = 1. This summer, 4 researchers announced and gave talks related to a proof that all the other claims are false. When n = 2, a key object in the disproof is $(L_{K(2)}K(E_1))^{hG_1}$, a rich object that will partly be treated in the talk as a black box. When $p \geq 5$, there are 3 models for this object that can be extracted from the arXived and published literature and 2 of them are due to the speaker. One of those 2 is also valid for p = 2, 3, and we believe its construction can play a role in building the partially non-arXived and unpublished 3rd model, which is valid for all p and is the model that was used in the disproof. To fully understand the Ausoni-Rognes Conjectures, one wants to know explicitly the homotopy groups of the key object. By using the speaker's first model and Jannsen's continuous cohomology instead of Tate's continuous cohomology, there is a 3-column spectral sequence (hfpss) for computing these groups. Unlike the other two models, the first model is low-tech and we will explain that we believe there is also a low-tech way to show that this hfpss is actually 2-column, reducing the desired computation to a short exact sequence that we think may be split exact. We have reduced our belief to verifying that a certain tower of abelian groups is Mittag-Leffler. We hope to verify this without using not-yet-published high-tech work of Hahn, Raksit, and Wilson.
+
+  - date: 2023-09-29
+    title: 'Using the resolution of the Telescope Conjecture as a drop-off point for an introduction to Jannsen''s continuous group cohomology, II'
+    speaker: 'Daniel Davis'
+    affiliation: 'UL Lafayette'
+    abstract: |-
+      This talk, a continuation of last week's seminar, will begin by reviewing the progression from G-set to topological G-module and their analogues in the world of spectra. We also say a little about the three models referred to last time. The focus will be on building the 3-column hfpss for computing the stable homotopy groups of last week's beautiful black box. The key player here is Jannsen's continuous cohomology and a short exact sequence for it.
+
+  - date: 2023-10-06
+    title: 'Using the resolution of the Telescope Conjecture as a drop-off point for an introduction to Jannsen''s continuous group cohomology, III'
+    speaker: 'Daniel Davis'
+    affiliation: 'UL Lafayette'
+    abstract: |-
+      This talk is a continuation of last week's seminar. Our focus is on building the 3-column hfpss that previous abstracts in this series have referred to. We will discuss the definition of Jannsen's continuous cohomology and a short exact sequence that involves it, and then, as time permits, we will discuss work in progress on trying to push our results further. In particular, we will discuss the possibility of showing that the aforementioned hfpss is actually just a 2-column one.
+
+  - date: 2023-11-03
+    format: 'zoom'
+    title: 'Algebraic K-theory of the two-periodic first Morava K-theory'
+    speaker: 'Haldun Ozgur Bayindir'
+    affiliation: 'University of London'
+    abstract: |-
+      Using a root adjunction formalism developed in an earlier work and logarithmic THH, we obtain a simplified computation of the algebraic K-theory of the complex K-theory spectrum. Furthermore, our computational methods also provide the algebraic K-theory of the two-periodic Morava K-theory spectrum of height 1.
+
+  - date: 2023-11-10
+    format: 'zoom'
+    title: 'A normalizer decomposition for compact Lie groups'
+    speaker: 'Eva Belmont'
+    affiliation: 'Case Western Reserve University'
+    abstract: |-
+      If G is a finite group, the normalizer decomposition is a way of expressing BG, up to p-completion, as a homotopy colimit of smaller groups. Building on a construction due to Libman for p-local finite groups, we obtain a normalizer decomposition for compact Lie groups. We recover decompositions due to Dwyer, Miller, and Wilkerson of 2-completed BSU(2) and BSO(3), and compute new decompositions of BSU(p) completed at p. The talk will also contain an introduction to fusion systems, which are related to a generalization of p-completed classifying spaces, as that is the setting for our work. This is joint work with Natalia Castellana, Jelena Grbic, Kathryn Lesh, and Michelle Strumila.

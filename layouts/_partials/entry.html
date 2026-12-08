@@ -1,0 +1,30 @@
+{{- /* One seminar entry. Context: dict "e" entry "id" anchor "full" bool (show time and room) */ -}}
+{{- $e := .e -}}
+{{- $full := .full -}}
+{{- $d := time.AsTime $e.date -}}
+<article class="talk{{ if not $e.title }} notice{{ end }}" id="{{ .id }}">
+  <p class="when">
+    <time datetime="{{ $d.Format "2006-01-02" }}">{{ $d.Format "Mon 2 Jan 2006" }}</time>
+    {{- if $full }}
+    {{- with $e.time }} · {{ . }}{{ end }}
+    {{- with $e.location }} · {{ . }}{{ end }}
+    {{- end }}
+    {{- if eq $e.format "zoom" }} · on Zoom{{ end }}
+  </p>
+  {{- with $e.title }}
+  <h3>{{ partial "title.html" . }}</h3>
+  {{- end }}
+  {{- with $e.speaker }}
+  <p class="who">{{ . }}{{ with $e.affiliation }} <span class="aff">({{ . }})</span>{{ end }}
+    {{- with $e.slides }} · <a href="{{ . }}">Slides</a>{{ end }}</p>
+  {{- end }}
+  {{- with $e.note }}
+  <p class="note">{{ . }}</p>
+  {{- end }}
+  {{- with $e.abstract }}
+  <details>
+    <summary>Abstract</summary>
+    {{ partial "text.html" . }}
+  </details>
+  {{- end }}
+</article>

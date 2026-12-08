@@ -1,0 +1,11 @@
+{{ define "main" }}
+{{- $latest := "" -}}
+{{- range $key, $sem := hugo.Data.seminar }}{{ $latest = $key }}{{ end -}}
+{{- $sem := index hugo.Data.seminar $latest -}}
+{{- $start := cond (eq $sem.term "Fall") (int $sem.year) (sub (int $sem.year) 1) -}}
+<p class="lead">The topology group at the University of Louisiana at Lafayette consists of
+<a href="https://userweb.ucs.louisiana.edu/~dxd0799/">Daniel Davis</a>,
+<a href="https://phck.net/">Philip Hackney</a>, and
+<a href="https://userweb.ucs.louisiana.edu/~C00401634/">Robin Koytcheff</a>.</p>
+{{ partial "year.html" (dict "start" $start "current" true) }}
+{{ end }}

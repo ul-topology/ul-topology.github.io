@@ -1,0 +1,83 @@
+term: Fall
+year: 2021
+source: 'math.louisiana.edu/node/97 (Topology Seminar), Wayback Machine capture of 2026-01-21'
+meeting: 'usually 11:00–12:00 on Fridays. Some meetings will be on Zoom and others will be in-person'
+contact: 'Philip Hackney'
+entries:
+  - date: 2021-09-10
+    format: 'zoom'
+    title: 'Graph categories for operadic structures'
+    speaker: 'Philip Hackney'
+    abstract: |-
+      In this talk, I'll give a brand new definition of several categories of graphs with loose ends. These categories have appeared previously in joint work with Robertson and Yau. Each is designed to control a particular operadic structure, like modular operads, cyclic operads, (wheeled) properads and so on, as well as their "higher" variants. This is analogous to the situation with the Moerdijk–Weiss dendroidal category Ω and the simplicial category Δ, which are useful for describing higher operads and higher categories.
+
+      We will explain the Segal condition and the relationship with operadic structures, and also how the new descriptions facilitate comparison of structures.
+
+      This talk will not require any background on generalized operads or operadic structures, nor will it require any knowledge of the graphical categories under discussion. Indeed, a key feature of the new definitions is that they can be understood from scratch, and nerve theorems allow one to define operadic structures as certain presheaves on these graph categories.
+
+  - date: 2021-09-17
+    format: 'zoom'
+    title: 'Integrals, trees, and spaces of pure braids and string links'
+    speaker: 'Robin Koytcheff'
+    abstract: |-
+      The based loop space of configurations in a Euclidean space $\mathbb{R}^n$ can be viewed as the space of pure braids in $\mathbb{R}^{n+1}$. In joint work with Komendarczyk and Volic, we studied its real cohomology using an integration map from a certain graph complex and recovered a result of Cohen and Gitler. Specifically, the map we studied is a composition of Kontsevich’s formality integrals and Chen’s iterated integrals. We showed that it is compatible with Bott-Taubes integrals for spaces of 1-dimensional string links in $\mathbb{R}^{n+1}$. As a corollary, the inclusion of pure braids into string links in $\mathbb{R}^{n+1}$ induces a surjection in cohomology for any n>2. More recently, we showed that the dual of the integration map embeds the homotopy groups of the space of pure braids into a space of trivalent trees. We also showed that a certain subspace of these homotopy groups injects into the homotopy groups of spaces of k-dimensional string links in $\mathbb{R}^{n+k}$ for many values of n and k.
+
+  - date: 2021-09-24
+    format: 'zoom'
+    title: 'Khovanov''s categorification of the Jones polynomial'
+    speaker: 'Jake Sundberg'
+    abstract: |-
+      This talk focuses primarily on the Bar-Natan paper of the same name, which gives a “picture-rich glimpse” into Khovanov homology. In this construction, a 1+1-dimensional TQFT is applied to the cube of resolutions of a knot to transition from a topological setting to an algebraic one. This construction gives the homological object at the core of this talk, which is strictly more powerful than the Jones polynomial. A long exact sequence used in computing Khovanov homology will be discussed if time permits.
+
+  - date: 2021-10-01
+    time: '11:15'
+    format: 'zoom'
+    title: 'A Gillet-Waldhausen theorem for chain complexes of sets'
+    speaker: 'Maru Sarazola'
+    affiliation: 'Johns Hopkins'
+    abstract: |-
+      In recent work, Campbell and Zakharevich introduced a new type of structure, called ACGW-category. These are double categories satisfying a list of axioms that seek to extract the properties of abelian categories which make them so particularly well-suited for algebraic K-theory. The main appeal of these double categories is that they generalize the structure of exact sequences in abelian categories to non-additive settings such as finite sets and reduced schemes, thus showing how finite sets and schemes behave like the objects of an exact category for the purpose of algebraic K-theory.
+
+      In this talk, we will explore the key features of ACGW categories and the intuition behind them. Then, we will move on to recent work with Brandon Shapiro where we further develop this program by defining chain complexes and quasi-isomorphisms for finite sets. These satisfy an analogue of the classical Gillet–Waldhausen Theorem, providing an alternate model for the K-theory of finite sets.
+
+  - date: 2021-10-15
+    time: '3:30'
+    format: 'zoom'
+    title: 'A topological characterization of the Kashiwara–Vergne groups'
+    speaker: 'Marcy Robertson'
+    affiliation: 'University of Melbourne'
+    abstract: |-
+      Solutions to the Kashiwara–Vergne equations in noncommutative geometry are a "higher dimensional" version of Drinfeld associators. In this talk we build on work of Bar-Natan and Dancso and identify solutions of the Kashiwara–Vergne equations with isomorphisms of (completed) wheeled props of "welded tangled foams" — a class of knotted surfaces in $\mathbb{R}^4$. As a consequence, we identify the symmetry groups of the Kashiwara–Vergne equations with automorphisms of our (completed) wheeled props.
+
+      The first part of this talk will be accessible to a general audience and I will not assume familiarity with the Kashiwara-Vergne equations, Drinfeld associators or wheeled props. Includes joint work with Z. Dancso and I. Halacheva.
+
+  - date: 2021-10-22
+    time: '3:30'
+    format: 'zoom'
+    title: 'Torsion in Khovanov Homology, Part I'
+    speaker: 'Jake Sundberg'
+    abstract: |-
+      Przytycki discovered infinite families of links and knots whose Khovanov homology contains torsion different than $\mathbb{Z}_2$. We examine the methodology used to find these families and discuss some counterexamples to the Przytycki–Sazdanović braid conjecture that were found using these techniques.
+
+  - date: 2021-10-29
+    time: '2:00'
+    format: 'zoom'
+    title: 'Torsion in Khovanov Homology, Part II'
+    speaker: 'Jake Sundberg'
+    abstract: |-
+      A homologically thin knot/link is one whose Khovanov homology over a ring R is supported on two adjacent diagonals. As an introduction to the topic, several related concepts are defined and examples are given. We work toward proving a theorem which gives conditions for which all torsion of knots/links which are homologically thin over an interval is $\mathbb{Z}_2$-torsion. If time permits, the Khovanov homology of closed 3-braids will be discussed.
+
+  - date: 2021-11-05
+    format: 'zoom'
+    title: 'Classifying model structures on finite total orders'
+    speaker: 'Scott Balchin'
+    affiliation: 'MPIM Bonn'
+    abstract: |-
+      To do abstract homotopy theory in a category of interest, one may assign to it the data of a Quillen model structure. This naturally raises the question of the possibility of classifying all model structures on a fixed category. In this talk I will report on joint work with Ormsby, Osorno and Roitzheim where we classify all model structures on the category [n]. In the process we will see many well known combinatorial invariants, and tantalizing links to the theory of equivariant homotopy theory. The talk will involve plenty of examples, and no prior knowledge will be assumed!
+
+  - date: 2021-11-19
+    format: 'zoom'
+    title: 'Torus knots and links'
+    speaker: 'Jake Sundberg'
+    abstract: |-
+      The primary goal of this talk is to classify knots and links which can be drawn on the surface of a torus with no points of intersection. To enrich the discussion, some necessary background on Seifert surfaces and matrices will be provided. The Khovanov homology of the torus links $T_{2k, 2kn}$ and $T'_{2k, 2kn}$, where the latter is a variant of the former with exactly half of the components' orientations reversed.

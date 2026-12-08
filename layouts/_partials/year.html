@@ -1,0 +1,30 @@
+{{- /* Both semesters of the academic year starting in the fall of the given year.
+       Context: dict "start" int "current" bool. Only the current year shows the meeting line,
+       links, per-talk times and rooms, and dates without a talk; the archive leaves them out. */ -}}
+{{- $start := .start -}}
+{{- $current := .current -}}
+{{- $keys := slice (printf "%d-2-fall" $start) (printf "%d-1-spring" (add $start 1)) -}}
+{{- range $key := $keys -}}
+{{- with index hugo.Data.seminar $key }}
+<section class="semester" id="{{ lower .term }}">
+  <h2>{{ .term }} {{ .year }}</h2>
+  {{- if and $current (or .meeting .contact .links) }}
+  <p class="meeting">
+    {{- with .meeting }}{{ strings.FirstUpper . }}.{{ end }}
+    {{- with .contact }} Contact: {{ . }}.{{ end }}
+    {{- range .links }} <a href="{{ .url }}">{{ .label }}</a>{{ end }}
+  </p>
+  {{- end }}
+  {{- $seen := newScratch -}}
+  {{- range .entries -}}
+    {{- $iso := (time.AsTime .date).Format "2006-01-02" -}}
+    {{- $n := $seen.Get $iso | default 0 -}}
+    {{- $seen.Set $iso (add $n 1) -}}
+    {{- $id := cond (eq $n 0) $iso (printf "%s-%d" $iso (add $n 1)) }}
+    {{- if or .title $current }}
+  {{ partial "entry.html" (dict "e" . "id" $id "full" $current) }}
+    {{- end }}
+  {{- end }}
+</section>
+{{- end -}}
+{{- end -}}

@@ -1,0 +1,58 @@
+{{- /* One piece of inline TeX (the text between $…$) set as HTML and Unicode. Context: string.
+       Returns an HTML string. Handles sub/superscripts, primes, \mathbb, \mathbf, \mathrm,
+       \operatorname and the symbols listed below. A piece using anything else is returned as
+       <span class="tex">$…$</span>, which makes the page load KaTeX (see baseof.html), and
+       the build prints a warning naming it. */ -}}
+{{- $p := . -}}
+{{- $m := $p -}}
+{{- /* Binary operators and relations, with their spacing. */ -}}
+{{- range $tex, $u := dict "times" "×" "to" "→" "rightarrow" "→" "wedge" "∧" "sqcup" "⊔" "geq" "≥" "ge" "≥" "leq" "≤" "le" "≤" "in" "∈" "cong" "≅" "simeq" "≃" "otimes" "⊗" "oplus" "⊕" -}}
+  {{- $m = replaceRE (printf `\s*\\%s(?:\s+|([^A-Za-z\s])|$)` $tex) (printf " %s $1" $u) $m -}}
+{{- end -}}
+{{- $m = replaceRE `\s*([=<>:])\s*` " $1 " $m -}}
+{{- /* Ordinary symbols. */ -}}
+{{- range $tex, $u := dict "infty" "∞" "alpha" "α" "beta" "β" "gamma" "γ" "delta" "δ" "epsilon" "ε" "lambda" "λ" "mu" "μ" "nu" "ν" "pi" "π" "rho" "ρ" "sigma" "σ" "tau" "τ" "phi" "φ" "omega" "ω" "Gamma" "Γ" "Delta" "Δ" "Sigma" "Σ" "Omega" "Ω" "ldots" "…" "dots" "…" "cdots" "⋯" -}}
+  {{- $m = replaceRE (printf `\\%s([^A-Za-z]|$)` $tex) (printf "%s$1" $u) $m -}}
+{{- end -}}
+{{- $m = replaceRE `\s*\\langle\s*` "⟨" $m -}}
+{{- $m = replaceRE `\s*\\rangle` "⟩" $m -}}
+{{- $m = replace $m "..." "…" -}}
+{{- $m = replace $m "'" "′" -}}
+{{- $m = replaceRE `,\s*` ", " $m -}}
+{{- /* Upright and bold words are fenced with § and ¤ so the italic pass can tell them apart. */ -}}
+{{- $m = replaceRE `\\hom([^A-Za-z]|$)` "§hom§$1" $m -}}
+{{- $m = replaceRE `\\(?:operatorname|mathrm)\{([A-Za-z]+)\}` "§$1§" $m -}}
+{{- $m = replaceRE `\\mathbf\{([A-Za-z]+)\}` "¤$1¤" $m -}}
+{{- /* Blackboard bold: letter by letter, fenced with ¶. */ -}}
+{{- $bb := dict "A" "𝔸" "C" "ℂ" "E" "𝔼" "F" "𝔽" "G" "𝔾" "H" "ℍ" "N" "ℕ" "P" "ℙ" "Q" "ℚ" "R" "ℝ" "S" "𝕊" "T" "𝕋" "Z" "ℤ" -}}
+{{- range findRE `\\mathbb\{[A-Z]+\}` $m | uniq -}}
+  {{- $out := "" -}}
+  {{- $ok := true -}}
+  {{- range split (substr . 8 (sub (len .) 9)) "" -}}
+    {{- with index $bb . }}{{ $out = print $out . }}{{ else }}{{ $ok = false }}{{ end -}}
+  {{- end -}}
+  {{- if $ok }}{{ $m = replace $m . (printf "¶%s¶" $out) }}{{ end -}}
+{{- end -}}
+{{- $html := "" -}}
+{{- if or (strings.Contains $m `\`) (strings.Contains $m "&") (strings.Contains $m "<") -}}
+  {{- warnf "math.html: no rule for $%s$; this page will load KaTeX" $p -}}
+  {{- $html = printf `<span class="tex">$%s$</span>` (htmlEscape $p) -}}
+{{- else -}}
+  {{- $m = replace $m "-" "−" -}}
+  {{- $m = replaceRE `[A-Za-zα-ω]+` "<i>$0</i>" $m -}}
+  {{- $m = replaceRE `§<i>([A-Za-z]+)</i>§` "$1" $m -}}
+  {{- $m = replaceRE `¤<i>([A-Za-z]+)</i>¤` "<b>$1</b>" $m -}}
+  {{- /* Single-token scripts first, so that ^{hG_1} nests correctly. */ -}}
+  {{- $m = replaceRE `\^(<i>[A-Za-zα-ω]</i>|[^<{\s])` "<sup>$1</sup>" $m -}}
+  {{- $m = replaceRE `_(<i>[A-Za-zα-ω]</i>|[^<{\s])` "<sub>$1</sub>" $m -}}
+  {{- $m = replaceRE `\^\{([^{}]*)\}` "<sup>$1</sup>" $m -}}
+  {{- $m = replaceRE `_\{([^{}]*)\}` "<sub>$1</sub>" $m -}}
+  {{- $m = replaceRE `¶([^¶]*)¶` `<span class="bb">$1</span>` $m -}}
+  {{- if or (strings.Contains $m "{") (strings.Contains $m "}") (strings.Contains $m "^") (strings.Contains $m "_") -}}
+    {{- warnf "math.html: could not set $%s$; this page will load KaTeX" $p -}}
+    {{- $html = printf `<span class="tex">$%s$</span>` (htmlEscape $p) -}}
+  {{- else -}}
+    {{- $html = printf `<span class="math">%s</span>` (strings.TrimSpace $m) -}}
+  {{- end -}}
+{{- end -}}
+{{- return $html -}}

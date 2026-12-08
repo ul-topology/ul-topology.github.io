@@ -1,0 +1,53 @@
+term: Spring
+year: 2010
+source: 'math.louisiana.edu/node/156 (Topology Seminar Archive), saved 2026-12-07'
+meeting: 'Fridays at 1 pm in MDD 306'
+links:
+  - label: 'Original seminar page'
+    url: 'https://userweb.ucs.louisiana.edu/~dxd0799/topologyseminar3.html'
+entries:
+  - date: 2010-01-29
+    title: 'Kan complexes and categories'
+    speaker: 'Daniel Davis'
+
+  - date: 2010-02-05
+    title: 'Kan complexes and $\infty$-categories'
+    speaker: 'Daniel Davis'
+
+  - date: 2010-02-19
+    title: '$\infty$-categories and composition through horns'
+    speaker: 'Daniel Davis'
+
+  - date: 2010-02-26
+    title: 'Introduction to digital topology'
+    speaker: 'Maciej Niebrzydowski'
+
+  - date: 2010-03-12
+    title: 'Axiomatic digital topology'
+    speaker: 'Maciej Niebrzydowski'
+
+  - date: 2010-03-19
+    title: '''Composition'' and joins for $\infty$-categories'
+    speaker: 'Daniel Davis'
+
+  - date: 2010-03-26
+    title: 'Equivalent metrics and the spans of graphs, Part I'
+    speaker: 'Thelma West'
+
+  - date: 2010-04-16
+    title: 'Equivalent metrics and the spans of graphs, Part II'
+    speaker: 'Thelma West'
+
+  - date: 2010-04-23
+    title: 'Equivalent metrics and the spans of graphs, Part III'
+    speaker: 'Thelma West'
+
+  - date: 2010-04-30
+    location: 'MDD 208'
+    title: '$A^1$-Representability of Hermitian $K$-theory'
+    speaker: 'Girja Shanker Tripathi'
+    affiliation: 'LSU'
+    role: 'graduate student'
+    slides: 'https://userweb.ucs.louisiana.edu/~dxd0799/thesis-presentation.pdf'
+    abstract: |-
+      I will discuss my result that in the $A^1$-homotopy category of smooth schemes over a field of characteristic not equal to 2, the Hermitian $K$-theory is representable by "orthogonal Grassmannians." This result is the Hermitian analogue of the corresponding result for algebraic $K$-theory. I will introduce some ideas (parallel to the ones in topology) from the $A^1$-homotopy theory developed by Morel and Voevodsky (1999).

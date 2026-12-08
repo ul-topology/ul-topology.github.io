@@ -1,0 +1,15 @@
+{{/* One page per academic year, generated from data/seminar/*.yaml */}}
+{{ $years := dict }}
+{{ range $key, $sem := hugo.Data.seminar }}
+  {{ $start := cond (eq $sem.term "Fall") (int $sem.year) (sub (int $sem.year) 1) }}
+  {{ $years = merge $years (dict (string $start) $start) }}
+{{ end }}
+{{ range $k, $start := $years }}
+  {{ $end := add $start 1 }}
+  {{ $slug := printf "%d-%s" $start (substr (string $end) 2) }}
+  {{ $.AddPage (dict
+      "path" $slug
+      "title" (printf "%d–%s" $start (substr (string $end) 2))
+      "weight" (sub 3000 $start)
+      "params" (dict "start" $start)) }}
+{{ end }}

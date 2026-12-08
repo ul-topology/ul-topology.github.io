@@ -1,0 +1,186 @@
+year: 2017
+topic: 'Topology'
+dates: '10–12 November 2017'
+status: 'held'
+location: 'Maxim Doucet Hall, room 208'
+organizers:
+  - 'Scott Bailey (Clayton State)'
+  - 'Daniel Davis (UL Lafayette)'
+  - 'Robin Koytcheff (UL Lafayette)'
+  - 'Peter Oman (Southeast Missouri State)'
+sources:
+  - 'math.louisiana.edu/node/158 (Roeling Conference Archive), Wayback Machine capture of 2026-04-13'
+  - 'math.louisiana.edu/node/272 (2017 conference page), Wayback Machine capture of 2019-07-17'
+talks:
+  - date: 2017-11-10
+    time: '1:30–2:20'
+    speaker: 'Michael Kelly'
+    affiliation: 'Loyola University - New Orleans'
+    kind: 'invited'
+    title: 'Fixed point index bounds and aspherical 2-complexes'
+    abstract: |-
+      Given a self-map of a compact, connected topological space we consider the problem of determining upper and lower bounds for the fixed point indices of the map. One can not expect to have bounds in general, so we need to restrict attention to the class of spaces considered and also the class of self-maps. Motivated by an elementary result in the case of a 1-dimensional complex this talk will focus attention to the setting of 2-complexes. Some past results and related examples will be presented, leading to some current joint work with D. L. Goncalves (U. Sao Paulo, Brasil).
+
+  - date: 2017-11-10
+    time: '2:35–3:20'
+    speaker: 'Jeremy Brazas'
+    affiliation: 'West Chester University'
+    kind: 'invited'
+    title: 'Detecting Local Properties of Fundamental Groups'
+    abstract: |-
+      Recent advances in the understanding of fundamental groups of spaces with wild local structure have significant connections and applications to infinite group theory and topological algebra. For instance, Katsuya Eda's remarkable homotopy classification of 1-dimensional spaces implies that homotopy type of a 1-dimensional Peano continuum, e.g. the Hawaiian earring, Sierpinski carpet, and Menger curve, is completely determined by the isomorphism type of its fundamental group. When considering such spaces, the algebraic structure of $\pi_1(X,x_0)$ often depends heavily on the local structure of $X$. Roughly speaking, to verify local properties that characterize this kind of dependence, it is necessary to detect the existence of a specific homotopy given a certain, possibly infinite, arrangement of paths. In this talk, I'll discuss joint work with Hanspeter Fischer that introduces a unified approach to characterizing and comparing a number of these properties by constructing closure operators on the $\pi_1$-subgroup lattice in terms of maps from a fixed “test" domain.
+
+  - date: 2017-11-10
+    time: '3:35–4:20'
+    speaker: 'Scott Bailey'
+    affiliation: 'Clayton State'
+    kind: 'invited'
+    title: 'Modules and splittings'
+    abstract: |-
+      Computations involving the root invariant prompted Mahowald and Shick to develop the slogan: "the root invariant of $v_n$-periodic homotopy is $v_n$-torsion." While neither a proof, nor a precise statement, of this slogan appears in the literature, numerous authors have offered computational evidence in support of its fundamental idea. In this talk, we will discuss the modules and splittings involved in this computational evidence, and provide yet another example in support of the slogan.
+
+  - date: 2017-11-10
+    time: '4:35–5:25'
+    speaker: 'David Shea Vela-Vick'
+    affiliation: 'Louisiana State University'
+    kind: 'invited'
+    title: 'Transverse invariants, knot Floer homology and branched covers'
+    abstract: |-
+      Heegaard Floer theory provides a powerful suite of tools for studying 3-manifolds and their subspaces. In 2006, Ozsvath, Szabo and Thurston defined an invariant of transverse knots which takes values in a combinatorial version of this theory for knots in the 3-sphere. In this talk, we discuss a refinement of their combinatorial invariant via branched covers and discuss some of its properties. This is joint work with Mike Wong.
+
+  - date: 2017-11-11
+    time: '8:30–9:20'
+    speaker: 'Samuel Lisi'
+    affiliation: 'Mississippi'
+    kind: 'invited'
+    title: 'Symplectic homology for complements of smooth divisors'
+    abstract: |-
+      Symplectic Homology is a kind of Floer homology defined for a class of non-compact symplectic manifolds including cotangent bundles and smooth affine algebraic varieties. In joint work with Luis Diogo, we have developed a method of computing Symplectic Homology for the complement of a smooth divisor in a projective variety in terms of the Gromov-Witten invariants of the divisor and of the variety. I will provide some background on symplectic homology, including a discussion of some of its applications, and will then discuss some of the ingredients of the proof of our theorem.
+
+  - date: 2017-11-11
+    time: '9:30–10:20'
+    speaker: 'Ettore Aldrovandi'
+    affiliation: 'Florida State'
+    kind: 'invited'
+    title: 'Biextensions of stable modules and presentations of bimonoidal categories'
+    abstract: |-
+      There is an increasing interest about bimonoidal, or "rig" categories, as possible inputs of various machines outputting $K$-theory spectra. The underlying 1-types of such categories are represented by stable modules. We show that the rig structure can be described in terms of so-called biextensions of such modules.
+
+  - date: 2017-11-11
+    time: '10:35–11:25'
+    speaker: 'Saul Glasman'
+    affiliation: 'Minnesota'
+    kind: 'invited'
+    title: 'Stratified topology and the yoga of orbital categories'
+    abstract: |-
+      In joint work with a number of collaborators, particularly C. Barwick, E. Dotto, D. Nardin and J. Shah, we have developed a formalism that "takes the G out of 'genuine'" by substituting the orbit category $O_G$ for a category with similar properties in the machinery of unstable and stable equivariant homotopy theory. I'll give an overview of some of the successes of this theory, which puts G-spectra on the same footing as seemingly dissimilar objects coming from functor calculus. I'll then discuss a new connection between the theory of orbital categories and stratified topology, linking perverse sheaves to the equivariant slice filtration used in Hill, Hopkins and Ravenel's solution of the Kervaire invariant one problem. If time permits I'll end with some musings about stratified $\infty$-topoi and their shapes.
+
+  - date: 2017-11-11
+    time: '11:40–12:00'
+    speaker: 'Haldun Ozgur Bayindir'
+    affiliation: 'University of Illinois at Chicago'
+    kind: 'student'
+    title: 'Topological equivalences of E-infinity DGAs'
+    abstract: |-
+      To capture more information about a topological space, one considers the co-chain complex of a space with extra multiplicative structure instead of just the co-chain complex itself. One of these structures is called the E-infinity structure. An E-infinity DGA is a chain complex with a multiplication that is associative and commutative up to coherent higher homotopies. Co-chain complexes of topological spaces are examples of E-infinity DGAs.
+
+      Weak equivalences of E-infinity DGAs are maps of E-infinity DGAs that induce an isomorphism in homology, these are called quasi-isomorphisms. In our work, we use stable homotopy theory to construct new equivalences between E-infinity DGAs which we call E-infinity topological equivalences. E-infinity DGAs are called E-infinity topologically equivalent when the corresponding commutative ring spectra are weakly equivalent. Quasi-isomorphic E-infinity DGAs are topologically equivalent. We show that the converse to this statement is not true, i.e. we construct examples of E-infinity DGAs that are E-infinity topologically equivalent but not quasi-isomorphic. This means that there are more equivalences to consider between E-infinity DGAs than just quasi-isomorphisms. Also, we show that for co-chain complexes of spaces with integer coefficients, E-infinity topological equivalences and quasi-isomorphisms agree.
+
+  - date: 2017-11-11
+    time: '1:30–2:20'
+    speaker: 'Nathaniel Stapleton'
+    affiliation: 'University of Kentucky, Regensburg'
+    kind: 'invited'
+    title: 'The character of the total power operation'
+    abstract: |-
+      In the 90's Goerss, Hopkins, and Miller proved that the Morava E-theories are $E_\infty$-ring spectra in a unique way. Since then several people including Ando, Hopkins, Strickland, and Rezk have worked on explaining the effect of this structure on the homotopy groups of the spectrum. In this talk, I will present joint work with Barthel that shows how a form of character theory due to Hopkins, Kuhn, and Ravenel can be used to reduce this problem to a combination of combinatorics and the $GL_n(Q_p)$-action on the Drinfeld ring of full level structures which shows up in the local Langlands correspondence.
+
+  - date: 2017-11-11
+    time: '2:30–3:20'
+    speaker: 'Jennifer Hom'
+    affiliation: 'Georgia Tech'
+    kind: 'invited'
+    title: 'Heegaard Floer homology and homology cobordism'
+    abstract: |-
+      Heegaard Floer homology is an invariant of closed three-manifolds. We consider three-manifolds up to a weaker notion of equivalence known as homology cobordism. Using additional data from the involutive Heegaard Floer homology package of Hendricks and Manolescu, we discuss applications of Heegaard Floer homology to homology cobordism. This is joint work with Kristen Hendricks and Tye Lidman.
+
+  - date: 2017-11-11
+    time: '3:30–4:15'
+    speaker: 'Mentor Stafa'
+    affiliation: 'Tulane University'
+    kind: 'invited'
+    title: 'The rational cohomology of representation spaces'
+    abstract: |-
+      Let $\pi$ be a discrete group and $G$ be a Lie group. We study the topology and in particular cohomology of the space of representations $Hom(\pi,G)$. For $\pi$ a nilpotent group or a free abelian group we describe the rational cohomology of the representation space in terms of the invariants of finite reflection groups. Moreover, we describe stability properties for the cohomology of representation spaces and character varieties. This is joint work with Dan Ramras.
+
+  - date: 2017-11-11
+    time: '4:25–4:45'
+    speaker: 'Sudipta Kolay'
+    affiliation: 'Georgia Tech'
+    kind: 'student'
+    title: 'Braided Embeddings'
+    abstract: |-
+      The theory of braids has been very useful in the study of classical knot theory. One can hope that higher dimensional braids will play a similar role in higher dimensional knot theory. In this talk we will introduce the concept of braided embeddings, and discuss existence, lifting and isotopy problems for braided embeddings.
+
+  - date: 2017-11-11
+    time: '4:55–5:15'
+    speaker: 'Yaineli Valdes'
+    affiliation: 'Florida State University'
+    kind: 'student'
+    title: 'Multifunctor from Waldhausen Categories to the 1-type of their K-theory Spectrum'
+    abstract: |-
+      Zakharevich gave a proof of the fact that the category of Waldhausen categories is a closed symmetric multicategory and algebraic K-theory is a multifunctor from the category of Waldhausen categories to the category of spectra. By assigning to any Waldhausen category the fundamental groupoid of the 1-type of its K-theory spectrum, we get a 1-functor from the category of Waldhausen categories to the category of Picard groupoids (since stable 1-types are classified by Picard groupoids). We want to show this 1-functor is a multifunctor. We use the algebraic model defined by Muro and Tonks to define the multifunctor. This is useful because it will describe the algebraic structures on the 1-type of the K-theory spectra induced by the multiexactness pairings on the level of Waldhausen categories.
+
+  - date: 2017-11-11
+    time: '5:25–5:45'
+    speaker: 'Christina Osborne'
+    affiliation: 'Virginia'
+    kind: 'student'
+    title: 'Investigations of the classifying and classification diagrams'
+    abstract: |-
+      One can classify categories by using the nerve construction. But the nerve cannot determine the difference between certain types of categories. For example, the nerve cannot distinguish the difference between the trivial category and a category with two objects and one nontrivial morphism between the objects. Rezk's classifying and classification diagrams are generalizations of the nerve construction and can distinguish the difference between these categories. In this talk, we will discuss applying the appropriate diagram to the category of finite sets and the category of graphs as well as the relationship between these diagrams. Also, we will describe the classification diagram of a category where all of the morphisms are weak equivalences.
+
+  - date: 2017-11-12
+    time: '8:30–8:50'
+    speaker: 'Jacobson Blomquist'
+    affiliation: 'Ohio State University'
+    kind: 'student'
+    title: 'Higher stabilization and completion with respect to stable homotopy'
+    abstract: |-
+      We will explain how estimates from a higher stabilization theorem show that the stable homotopy completion studied by Carlsson, and subsequently in Arone-Kankaanrinta (S-localization), fits into a derived adjunction via the Arone-Ching theory that can be turned into a derived equivalence by restricting to simply connected spaces. If time permits, the analogous results from finite suspensions of spaces, and their analogs and duals in structured ring spectra, will be discussed.
+
+  - date: 2017-11-12
+    time: '9:00–9:20'
+    speaker: 'Miriam Kuzbary'
+    affiliation: 'Rice University'
+    kind: 'student'
+    title: 'A new concordance group of links'
+    abstract: |-
+      The knot concordance group has been the subject of much study since its introduction by Ralph Fox and John Milnor in 1966. One might hope to generalize the notion of a concordance group to links; however, the immediate generalization to the set of links up to concordance does not form a group since connected sum of links is not well-defined. In 1988, Jean Yves Le Dimet defined the string link concordance group, where a link is based by a disk and represented by embedded arcs in $D^2 \times I$. In 2012, Andrew Donald and Brendan Owens defined groups of links up to a notion of concordance based on Euler characteristic. However, both cases expand the set of links modulo concordance to larger sets and each link has many representatives in these larger groups. In this talk, I will present joint work with Matthew Hedden where we define a link concordance group based on the "knotification" construction of Peter Ozsváth and Zoltan Szabó, giving a definition of a link concordance group where each link has a unique group representative. I will also present invariants for studying this group coming from Heegaard-Floer homology as well as a new group theoretic invariant for studying concordance of knots inside certain types of 3-manifolds.
+
+  - date: 2017-11-12
+    time: '9:30–9:50'
+    speaker: 'Fang Sun'
+    affiliation: 'Tulane University'
+    kind: 'student'
+    title: 'Manifolds with the fixed point property and their squares'
+    abstract: |-
+      We shall consider the Cartesian squares (powers) of manifolds with the fixed point property (f.p.p.). Examples of manifolds with the f.p.p. whose symmetric squares fail to have the f.p.p. will be given.
+
+  - date: 2017-11-12
+    time: '10:00–10:50'
+    speaker: 'Rafal Komendarczyk'
+    affiliation: 'Tulane University'
+    kind: 'invited'
+    title: 'Knot and link invariants for vector fields'
+    abstract: |-
+      In 1979, V. I. Arnold showed that the fundamental invariant of 2-component links, namely the linking number, can be generalized to an invariant of volume preserving vector fields. In this talk, Arnold's construction will be outlined, together with various applications in mathematical physics and geometric knot theory. Further, more recent results concerning generalizations of this construction to Vassiliev invariants of knots, and Milnor higher linking numbers will be presented.
+
+  - date: 2017-11-12
+    time: '11:00–11:50'
+    speaker: 'Mona Merling'
+    affiliation: 'Johns Hopkins'
+    kind: 'invited'
+    title: 'Equivariant A-theory'
+    abstract: |-
+      Waldhausen's introduction of A-theory of spaces revolutionized the early study of pseudo-isotopy theory. Waldhausen proved that the A-theory of a manifold splits as its suspension spectrum and a factor Wh(M) whose first delooping is the space of stable h-cobordisms, and its second delooping is the space of stable pseudo-isotopies. I will describe a joint project with C. Malkiewich aimed at telling the equivariant story if one starts with a manifold M with group action by a finite group G.

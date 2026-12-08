@@ -1,0 +1,44 @@
+term: Spring
+year: 2023
+source: 'math.louisiana.edu/node/97 (Topology Seminar), Wayback Machine capture of 2026-01-21'
+meeting: '12:50–1:50 on Fridays in 208 Maxim Doucet Hall or on Zoom'
+contact: 'Robin Koytcheff'
+entries:
+  - date: 2023-02-10
+    title: 'Monoidal envelopes for dendroidal spaces'
+    speaker: 'David Kern'
+    affiliation: 'Université de Montpellier'
+    abstract: |-
+      Segal dendroidal spaces are an arboreal model for ∞-operads, allowing one to reason with them from an operadic point of view — in contrast with the more combinatorial viewpoint of Lurie's ∞-categories of operators. However, certain constructions are more difficult to obtain in this model, chief among which the relation to monoidal ∞-categories, and more generally the notion of cocartesian fibrations of operads. We present a definition of a monad on dendroidal spaces that constructs their monoidal envelopes, and which can be put to use to define cocartesian fibrations and thus monoidal ∞-categories, as well as interpret certain of Lurie's constructions as an (un)straightening correspondence for ∞-operads. The construction relies on a bridge between the dendroidal and combinatorial points of view provided by a plus construction of Barwick and of Berger.
+
+  - date: 2023-03-03
+    title: 'Properads of Riemann surfaces in symplectic topology'
+    speaker: 'Yash Deshmukh'
+    affiliation: 'Columbia University'
+    abstract: |-
+      I will introduce properads of framed and stable Riemann surfaces relevant to symplectic topology. I will then discuss a homotopical relationship between these properads motivated (partially) by their actions on symplectic invariants. Time permitting, I will discuss some ongoing work on using formal constructions from the theory of properads to give a systematic construction of a new family of operations on these symplectic invariants. (No prior knowledge of symplectic topology will be assumed.)
+
+  - date: 2023-03-17
+    title: 'Haefliger''s approach for spherical embeddings modulo immersions'
+    speaker: 'Neeti Gauniyal'
+    affiliation: 'Kansas State University'
+    abstract: |-
+      I will discuss that one can deduce from Haefliger's work (1966) that the set of connected components for the space <span class=overline>$Emb$</span>$(S^n,S^{n+q})$ of spherical embeddings modulo immersions is isomorphic to a certain homotopy group for $q\geq 3$. As a consequence, we see that all the terms of the homotopy long exact sequence of the pair $(SG/SG_q,SO/SO_q)$ have a geometric meaning relating to spherical embeddings and immersions. Also, I will briefly discuss the case when $q=2$.
+    original-abstract: |-
+      I will discuss that one can deduce from Haefliger's work (1966) that the set of connected components for the space $\overline{Emb}(S^n,S^{n+q})$ of spherical embeddings modulo immersions is isomorphic to a certain homotopy group for $q\geq 3$. As a consequence, we see that all the terms of the homotopy long exact sequence of the pair $(SG/SG_q,SO/SO_q)$ have a geometric meaning relating to spherical embeddings and immersions. Also, I will briefly discuss the case when $q=2$.
+
+  - date: 2023-03-24
+    format: 'zoom'
+    title: 'Embedding calculus of singular manifolds'
+    speaker: 'Connor Malin'
+    affiliation: 'Notre Dame'
+    source: 'announcement email of 2023-03-20'
+    abstract: |-
+      We extend embedding calculus to the setting of manifolds with a single singularity. In this setting, we produce a Pontryagin-Thom collapse map which for a compact, connected, framed manifold $M$ yields an interesting automorphism of $T_\infty \Sigma^\infty_+ \mathrm{Emb}^{fr}(M,-)(M)$. Our approach is to extend the Koszul self-duality of the $E_n$ operad to a compactly supported Koszul self-duality of the right module $E_M$. We also discuss implications for Goodwillie calculus and factorization homology.
+
+  - date: 2023-03-31
+    title: 'Limits in higher categories'
+    speaker: 'Martina Rovelli'
+    affiliation: 'University of Massachusetts Amherst'
+    abstract: |-
+      The universal properties of many objects in mathematics are encoded as those of limits and colimits of certain diagrams valued in an ordinary category. With the rising growth of fields that rely on the language of higher categories – such as derived algebraic geometry, higher topos theory, categorification of knot invariants, homotopy type theory – it becomes necessary to develop a useable and consistent theory of limits and colimits for diagrams valued in an n-category or an (∞, n)-category. We’ll describe work in progress with Moser and Rasekh towards addressing the case of n = 2 or higher.

@@ -1,0 +1,44 @@
+term: Fall
+year: 2017
+source: 'math.louisiana.edu/node/97 (Topology Seminar), Wayback Machine capture of 2026-01-21'
+meeting: 'at 1:00 on Fridays in 208 Maxim Doucet Hall'
+entries:
+  - date: 2017-09-08
+    title: 'An introduction to the Goerss-Hopkins Linearization Hypothesis and a connection to continuous G-spectra.'
+    speaker: 'Daniel Davis'
+
+  - date: 2017-09-15
+    title: 'More about the Goerss-Hopkins Linearization Hypothesis and a connection to continuous G-spectra.'
+    speaker: 'Daniel Davis'
+
+  - date: 2017-09-22
+    title: 'The Goerss-Hopkins Linearization Hypothesis and continuous G-spectra, part 3.'
+    speaker: 'Daniel Davis'
+
+  - date: 2017-09-29
+    title: 'The Goerss-Hopkins Linearization Hypothesis and continuous G-spectra, part 4.'
+    speaker: 'Daniel Davis'
+
+  - date: 2017-10-13
+    title: 'The Goerss-Hopkins Linearization Hypothesis and continuous G-spectra, part 5.'
+    speaker: 'Daniel Davis'
+
+  - date: 2017-10-20
+    title: 'Finite-type invariants of knots, links, and string links'
+    speaker: 'Robin Koytcheff'
+    abstract: |-
+      Finite-type knot invariants (a.k.a. Vassiliev invariants) are an important class of invariants in that they conjecturally approximate all knot invariants and hence separate knots. They may also be defined for (closed) links and string links, and they are known to separate string links up to link homotopy. In other words, they are a complete invariant of string links where each component may pass through itself. This parallels (and is related to) a story about the kappa invariant, which conjecturally separates closed links up to link homotopy. In joint work with F. Cohen, Komendarczyk, and Shonkwiler, we showed that the kappa invariant separates string links up to link homotopy. In this talk, we will focus on the elementary, purely combinatorial description of finite-type invariants.
+
+  - date: 2017-10-27
+    title: 'Homotopy string links, configuration spaces, and the kappa invariant'
+    speaker: 'Robin Koytcheff'
+    abstract: |-
+      A link is an embedding of disjoint circles in space. A link homotopy is a path between two links where distinct components may not pass through each other, but where a component may pass through itself. In the 1990s, Koschorke conjectured that link homotopy classes of n-component links are distinguished by the kappa invariant. This invariant is essentially the map that a link induces on configuration spaces of n points. In joint work with F. Cohen, Komendarczyk, and Shonkwiler, we proved an analogue of this conjecture for string links. A key ingredient is a multiplication on maps of configuration spaces, akin to concatenation of loops in a space. This approach is related to recent joint work with Budney, Conant, and Sinha on finite-type knot invariants and the Taylor tower for the space of knots.
+
+  - date: 2017-11-17
+    title: 'The Simplicial Model Category Structure on Symmetric Spectra'
+    speaker: 'Thomas Credeur'
+
+  - date: 2017-12-01
+    title: 'Symmetric Spectra and the Quillen Equivalence with Bousfield-Friedlander Spectra'
+    speaker: 'Thomas Credeur'

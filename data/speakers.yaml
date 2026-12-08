@@ -1,0 +1,17 @@
+# Used only to build the speaker index; the talk records themselves are left as announced.
+
+# Variant spellings -> the name they are listed under.
+aliases:
+  'Christopher Ryan': 'Chris Ryan'
+  'Jozsef Z. Farkas': 'Jozsef Farkas'
+
+# Alphabetization key, for names whose last word is not the right key.
+sort:
+  'Paul Arnaud Songhafouo Tsopméné': 'songhafouo tsopmene'
+  'Luciana Basualdo Bonatto': 'basualdo bonatto'
+  'Jonathan Steven Prieto Cubides': 'prieto cubides'
+  'Valentina Zapata Castro': 'zapata castro'
+  'Eduardo Fernández Fuertes': 'fernandez fuertes'
+  'Matthew Di Meglio': 'di meglio'
+  'Danica Kosanović': 'kosanovic'
+  'Ismar Volić': 'volic'

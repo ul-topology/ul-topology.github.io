@@ -1,0 +1,39 @@
+{{ define "main" }}
+{{- $c := index (index hugo.Data "lloyd-roeling") (string .Params.year) -}}
+<h1>Lloyd Roeling Conference {{ $c.year }}: {{ $c.topic }}</h1>
+<p class="lead">
+  {{- with $c.edition }}{{ . }} Lloyd Roeling / UL Lafayette Mathematics Conference. {{ end -}}
+  {{ $c.dates }}{{ with $c.location }}, {{ . }}{{ end }}.
+</p>
+{{- with $c.note }}<p>{{ . }}</p>{{ end }}
+{{- with $c.organizers }}<p>Organizers: {{ delimit . ", " }}.</p>{{ end }}
+{{- with $c.contact }}<p>Contact: {{ . }}.</p>{{ end }}
+{{- with $c.links }}<p>{{ range . }}<a href="{{ .url }}">{{ .label }}</a> {{ end }}</p>{{ end }}
+<section class="semester">
+{{- $day := "" -}}
+{{- range $c.talks }}
+  {{- with .date }}
+    {{- $d := time.AsTime . -}}
+    {{- $iso := $d.Format "2006-01-02" -}}
+    {{- if ne $iso $day }}
+  <h2>{{ $d.Format "Monday, 2 January 2006" }}</h2>
+    {{- $day = $iso -}}
+    {{- end }}
+  {{- end }}
+  <article class="talk{{ if not .title }} notice{{ end }}">
+    {{- if or .time .kind }}
+    <p class="when">{{ .time }}{{ if and .time .kind }} · {{ end }}{{ with .kind }}{{ . }} talk{{ end }}</p>
+    {{- end }}
+    {{- with .title }}<h3>{{ partial "title.html" . }}</h3>{{ end }}
+    <p class="who">{{ .speaker }}{{ with .affiliation }} <span class="aff">({{ . }})</span>{{ end }}
+      {{- with .slides }} · <a href="{{ . }}">Slides</a>{{ end }}</p>
+    {{- with .abstract }}
+    <details>
+      <summary>Abstract</summary>
+      {{ partial "text.html" . }}
+    </details>
+    {{- end }}
+  </article>
+{{- end }}
+</section>
+{{ end }}

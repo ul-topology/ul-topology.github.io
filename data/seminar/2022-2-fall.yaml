@@ -1,0 +1,28 @@
+term: Fall
+year: 2022
+source: 'math.louisiana.edu/node/97 (Topology Seminar), Wayback Machine capture of 2026-01-21'
+meeting: '1:15–2:15 on Fridays in 208 Maxim Doucet Hall'
+contact: 'Daniel Davis'
+entries:
+  - date: 2022-10-27
+    time: '4:50 pm'
+    location: 'MDD 208'
+    title: 'Frobenius algebras, spans, and symplectic categories'
+    speaker: 'Walker Stern'
+    affiliation: 'University of Virginia'
+    abstract: |-
+      In this talk, I will discuss ongoing work seeking to classify variants of Frobenius objects in categories of spans, as well as motivation coming from Topological Field Theories and symplectic geometry. This talk is in part based on joint work with Ivan Contreras and Rajan Mehta.
+
+  - date: 2022-11-18
+    format: 'zoom'
+    title: 'How the Grothendieck construction treats categories equipped with extra structure'
+    speaker: 'Joe Moeller'
+    affiliation: 'Cyber Infrastructure Group, National Institute of Standards and Technology'
+    abstract: |-
+      The Grothendieck construction exhibits one of the most fundamental relations in category theory, namely the equivalence between fibrations and indexed categories. We give two monoidal variations of the construction, one where monoidal structure is present in the fibers, and one where it is present on the total category. As monoidal categories are principal players in applied category theory, it has proven to be a useful tool for building and studying categories that arise in applications. We extend these results from monoidal categories to linearly distributive categories (LDCs). LDCs generalize monoidal categories by providing two different ways of composing in parallel. They have applications in many areas including computer science and quantum mechanics. After reviewing the monoidal case and giving examples of how it has been used in applications, we give variants of the Grothendieck construction with linearly distributive structure on the fibers and on the total category.
+
+  - date: 2022-12-02
+    title: 'We read a recent theorem by Mathew et al., then looked a term up in the dictionary and made progress for an Ausoni-Rognes conjecture.'
+    speaker: 'Daniel Davis'
+    abstract: |-
+      Land, Mathew, Meier, and Tamme have a recent deep theorem about sifted colimits for T(n)-local ring spectra commuting with the T(n+1)-localized algebraic K-theory functor. We will state this theorem, explain a little about what the concepts/objects in it are – though algebraic K-theory will basically remain a black box – go into some detail about what sifted colimits (in 1-category theory) are, and then describe our result that is related to an Ausoni-Rognes conjecture about the Lubin-Tate spectrum $E_n$ and the extended Morava stabilizer group, a profinite group. This result, valid for all positive integers n and primes p, immediately yields a spectral sequence that should be closely related to one whose existence is a part of the conjecture (perhaps it is the conjectured spectral sequence).

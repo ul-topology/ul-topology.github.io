@@ -1,0 +1,14 @@
+{{ define "main" }}
+<h1>Seminar archive</h1>
+<ul class="years">
+{{- range .Pages.ByWeight }}
+  {{- $start := int .Params.start -}}
+  {{- $n := 0 -}}
+  {{- range slice (printf "%d-2-fall" $start) (printf "%d-1-spring" (add $start 1)) -}}
+    {{- with index hugo.Data.seminar . }}{{ range .entries }}{{ if .title }}{{ $n = add $n 1 }}{{ end }}{{ end }}{{ end -}}
+  {{- end }}
+  <li><a href="{{ .RelPermalink }}">{{ .Title }}</a> <span class="count">{{ $n }} talk{{ if ne $n 1 }}s{{ end }}</span></li>
+{{- end }}
+</ul>
+<p class="note">There was no seminar during the 2020–21 academic year.</p>
+{{ end }}

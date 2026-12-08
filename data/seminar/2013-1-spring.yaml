@@ -1,0 +1,46 @@
+term: Spring
+year: 2013
+source: 'math.louisiana.edu/node/156 (Topology Seminar Archive), saved 2026-12-07'
+meeting: 'Fridays at 1:00 in MDD 214'
+entries:
+  - date: 2013-02-01
+    title: 'An introduction to double categories'
+    speaker: 'Maciej Niebrzydowski'
+
+  - date: 2013-02-08
+    note: 'No seminar – Mardi Gras break'
+
+  - date: 2013-02-15
+    title: 'Symmetric spectra: the objects that give rise to generalized cohomology theories'
+    speaker: 'Daniel Davis'
+
+  - date: 2013-02-22
+    title: 'The symmetric monoidal category of symmetric spectra'
+    speaker: 'Daniel Davis'
+
+  - date: 2013-03-01
+    note: 'no seminar this week'
+
+  - date: 2013-03-08
+    title: 'Symmetric spectra: some examples and the notion of stable equivalence'
+    speaker: 'Daniel Davis'
+
+  - date: 2013-03-15
+    title: 'The Temperley-Lieb category and its applications'
+    speaker: 'Maciej Niebrzydowski'
+
+  - date: 2013-03-22
+    title: 'On some models in statistical mechanics and their connections with topology'
+    speaker: 'Maciej Niebrzydowski'
+
+  - date: 2013-04-12
+    title: 'On n-ary algebras and their applications in knot theory'
+    speaker: 'Maciej Niebrzydowski'
+
+  - date: 2013-04-19
+    title: 'On stable equivalences and connective symmetric spectra'
+    speaker: 'Daniel Davis'
+
+  - date: 2013-04-26
+    title: 'Finite projective geometry'
+    speaker: 'Vic Schneider'

@@ -1,0 +1,66 @@
+term: Spring
+year: 2009
+source: 'math.louisiana.edu/node/156 (Topology Seminar Archive), saved 2026-12-07'
+links:
+  - label: 'Original seminar page'
+    url: 'https://userweb.ucs.louisiana.edu/~dxd0799/topologyseminar2.html'
+entries:
+  - date: 2009-01-21
+    title: 'Introduction to span'
+    speaker: 'Thelma West'
+
+  - date: 2009-01-28
+    title: 'Span, pt. II: a consideration of ''an atriodic tree-like continuum with positive span'' (after Ingram)'
+    speaker: 'Thelma West'
+
+  - date: 2009-02-06
+    title: 'Sheaves of abelian groups on topological spaces'
+    speaker: 'Daniel Davis'
+
+  - date: 2009-02-13
+    title: 'Regular Sequences in unstable algebras over the Steenrod algebra'
+    speaker: 'Mara Neusel'
+    affiliation: 'Texas Tech'
+    source: 'original seminar page (userweb.ucs.louisiana.edu/~dxd0799/topologyseminar2.html), fetched 2026-12-07'
+    abstract: |-
+      An unstable algebra over the Steenrod algebra is a graded connected commutative algebra over a finite field equipped with an action of the Steenrod algebra. They appear for example as invariant rings over finite fields. Now, a basic question is: Which of the classical/nonclassical results in commutative algebra can be proven in the category of unstable algebras? Important results are for example the classification of injective modules in that category, the Lasker-Noether theorem and the prime filtration theorem. In my talk I will discuss an old result by Hartshorne, which reads for graded objects as follows: If H is a Noetherian (graded, commutative, connected) algebra over a field F, of Krull dimension n and depth d, then H is free as a module over $F[h_1, ..., h_d]$, where $h_1, ..., h_d \in H$ form a regular sequence of maximal length. Nick Kuhn asked: If H is an unstable algebra over the Steenrod algebra can we choose a regular sequence such that $F[h_1, ..., h_d]$ is also an object in the category of unstable algebras? I am studying this question with Lars Christensen (TTU).
+
+  - date: 2009-02-20
+    title: 'Connections between graph theory and knot theory'
+    speaker: 'Maciej Niebrzydowski'
+
+  - date: 2009-02-27
+    title: 'Defining sheaves with equalizer diagrams and Grothendieck sites'
+    speaker: 'Daniel Davis'
+
+  - date: 2009-03-06
+    title: 'Fibered products, sieves, and pretopologies on categories'
+    speaker: 'Daniel Davis'
+
+  - date: 2009-03-13
+    title: 'Connections between graph theory and knot theory, Part II'
+    speaker: 'Maciej Niebrzydowski'
+
+  - date: 2009-03-20
+    title: 'Obtaining Grothendieck sites via bases'
+    speaker: 'Daniel Davis'
+
+  - date: 2009-03-27
+    title: 'Topological quandles'
+    speaker: 'Maciej Niebrzydowski'
+
+  - date: 2009-04-03
+    title: 'Introduction to hyperspaces'
+    speaker: 'Thelma West'
+
+  - date: 2009-04-24
+    title: 'An Application of the snake and horseshoe lemmas to the functors $\operatorname{Hom}(-, G)$ and $\operatorname{Ext}(-, G)$, in the category $\mathbf{Ab}$'
+    speaker: 'Chris Ryan'
+    role: 'graduate student'
+    source: 'original seminar page (userweb.ucs.louisiana.edu/~dxd0799/topologyseminar2.html), fetched 2026-12-07'
+    abstract: |-
+      The horseshoe and snake lemmas are essential tools in homological algebra. Given an extension in $Mod_R$ of A by B and projective resolutions of A and B, a natural question is: "Is there a way to construct a projective resolution of the extension that makes the induced diagram commutative?" The horseshoe lemma answers this in the affirmative, and, additionally, it tells us how to construct the resolution in question. This result and the snake lemma can be used to prove that the functors $\operatorname{Hom}(-, G)$ and $\operatorname{Ext}(-, G)$ together form a contravariant homological $\delta$-functor in $\mathbf{Ab}$.
+
+  - date: 2009-05-01
+    title: 'Size levels of arcs, continued'
+    speaker: 'Thelma West'

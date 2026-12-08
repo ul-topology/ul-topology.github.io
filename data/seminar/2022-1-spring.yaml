@@ -1,0 +1,69 @@
+term: Spring
+year: 2022
+source: 'math.louisiana.edu/node/97 (Topology Seminar), Wayback Machine capture of 2026-01-21'
+meeting: 'usually 1:00–2:00 on Fridays. Some meetings will be on Zoom and others will be in-person'
+contact: 'Philip Hackney'
+entries:
+  - date: 2022-01-20
+    time: '4:40 pm'
+    format: 'zoom'
+    title: 'Operadic Unitarization'
+    speaker: 'Olivia Borghi'
+    affiliation: 'University of Melbourne'
+    abstract: |-
+      In the 1990 paper "Quasi-Hopf Algebras" V.G. Drinfe'ld describes a notion of hopf algebra with a weakened coassociativity called a quasi-Hopf algebra. He builds upon this notion and defines several different iterations of quasi-Hopf algebras with weakened cocommutativity. These include triangular, quasitriangular and coboundary quasi-Hopf alegbras. Drinfe'ld further describes a process of "unitarization" whereby we can provide certain quasitiangular quasi-Hopf algebras (quantum groups) with coboundary qausi-Hopf algebra structures. Tanaka duality tells us there is a correspondence between these weakened Hopf algebras and monoidal categories. Using Donald Yau's theory of G-monoidal categories I build an operadic counterpart to this "unitarization" whereby we can provide certain braided monoidal categories with coboundary monoidal structures. I then build a theory of infinite dimensional G-monoidal categories to describe this operadic unitarization in that setting.
+
+  - date: 2022-02-11
+    format: 'zoom'
+    title: 'Smooth embeddings and their families'
+    speaker: 'Danica Kosanović'
+    affiliation: 'ETH Zürich'
+    abstract: |-
+      Configuration spaces of manifolds are examples of spaces of embeddings, which can be employed for studying all other embedding spaces, via Goodwillie-Weiss-Klein calculus. We will discuss how certain classes in homotopy groups of configuration spaces give rise to nontrivial families of embeddings, that generalise lower central series of braid groups and Vassiliev-Gusarov-Habiro constructions in knot theory.
+
+  - date: 2022-02-25
+    format: 'zoom'
+    title: 'Open problems in graph models for operadic structures'
+    speaker: 'Philip Hackney'
+    affiliation: 'UL Lafayette'
+    abstract: |-
+      Last Fall we gave a talk about a new way to express the category of undirected graphs that is used to model modular operads. We will briefly recall this, and then present several related open problems.
+
+  - date: 2022-03-04
+    format: 'zoom'
+    title: 'Quasi-2-Segal sets'
+    speaker: 'Matt Feller'
+    affiliation: 'University of Virginia'
+    abstract: |-
+      There are various models of "categories up to homotopy," such as Segal spaces which are simplicial spaces satisfying a condition that encodes unique (up to homotopy) composition of morphisms. In the last decade, the study of simplicial spaces which satisfy a particular weaker algebraic condition was independently begun by both Dyckerhoff–Kapranov, who call them 2-Segal spaces, and Gálvez–Kock–Tonks, who call them decomposition spaces. Meanwhile, quasi-categories are an alternative model of up-to-homotopy categories whose theory has been massively developed in the past two decades, thanks largely due to Joyal and Lurie. With the ultimate hope of harnessing the technology for quasi-categories in the 2-Segal setting, we set out to define a 2-Segal version of quasi-categories as simplicial sets with a particular horn lifting condition. In particular, our goal is to describe an associated model structure on the category of simplicial sets.
+
+  - date: 2022-03-25
+    format: 'zoom'
+    title: 'Graphing, homotopy groups of spheres, and spaces of links and knots'
+    speaker: 'Robin Koytcheff'
+    affiliation: 'UL Lafayette'
+    abstract: |-
+      We determine the homotopy groups of spaces of 2-component long links in a range that depends on the dimensions of the source manifolds and target manifold. Our result applies in roughly the triple-point-free range, if one incorporates the dimension of the homotopy group into the source manifold. Within this range, graphing maps identify each group with the direct sum of a homotopy group of a sphere and a group of isotopy classes of higher-dimensional knots. We also show that the homotopy groups of a sphere generally form a direct summand of the homotopy groups of a space of links. Finally, by joining components, we obtain a nontrivial map from a homotopy group of a sphere into the first nontrivial homotopy group of a space of long knots with odd codimension. These maps send the class of each Hopf fibration to a generator.
+
+  - date: 2022-04-01
+    format: 'zoom'
+    title: 'Grothendieck–Teichmüller theory and modular operads'
+    speaker: 'Luciana Basualdo Bonatto'
+    affiliation: 'Oxford'
+    abstract: |-
+      The absolute Galois group of the rationals Gal(Q) is one of the most important concepts in number theory. Although we cannot explicitly describe more than two elements in this infinite group, we know it acts on well-known algebraic and topological objects in compatible ways. Grothendieck–Teichmüller theory uses these representations to study this Galois group. One of the most important representations comes from the compatible actions of Gal(Q) on all the profinite mapping class groups of surfaces. In this talk, we introduce an algebraic tool called an infinity modular operad and use it to construct an infinity modular operad of surfaces capturing the compatibility structure above. We show this admits an action of Gal(Q), translating the Grothendieck–Teichmüller program into the theory of infinity modular operads, which provides new ideas and tools to approach this problem. This is joint work with Marcy Robertson.
+
+  - date: 2022-04-08
+    format: 'zoom'
+    title: 'The homotopy-type of diffeomorphism groups of "small" manifolds, and their relation to spaces of string links'
+    speaker: 'Ryan Budney'
+    affiliation: 'University of Victoria'
+    abstract: |-
+      I will describe a technique for probing the homotopy-type of diffeomorphism groups of "small" manifolds. These techniques are largely dimension-agnostic, although they only give new results in dimension 4 and up. We generate our diffeomorphisms via an understanding of the homotopy-type of spaces of string links, and we also detect our diffeomorphisms using embedding-calculus (alternatively, finite-type invariants) for different spaces of string links. This allows us to say that the mapping class group of $S^1 \times D^3$ is not finitely generated. It also allows us to detect the Hatcher-Wagoner diffeomorphisms of $S^1 \times D^{n-1}$ for $n>5$, and it gives us some interesting mapping classes of $S^1 \times D^4$.
+
+  - date: 2022-04-29
+    format: 'zoom'
+    title: 'Twisted arrow categories of operads and Segal conditions'
+    speaker: 'Sergei Burkin'
+    abstract: |-
+      Several homotopy coherent structures can be defined via Segal conditions on presheaves over categories such as the simplex category, Moerdijk–Weiss dendroidal category, Segal's category, and Hackney–Robertson–Yau categories. We introduce a uniform construction of such categories from operads. The construction at least partially explains how and why these categories appear in homotopy theory.

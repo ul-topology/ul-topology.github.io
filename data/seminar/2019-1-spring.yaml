@@ -1,0 +1,68 @@
+term: Spring
+year: 2019
+source: 'math.louisiana.edu/node/97 (Topology Seminar), Wayback Machine capture of 2026-01-21'
+meeting: '1:00–2:00 on Fridays in 208 Maxim Doucet Hall'
+entries:
+  - date: 2019-01-25
+    title: 'Connectivity and growth in the homology of graph braid groups'
+    speaker: 'Ben Knudsen'
+    affiliation: 'Harvard University'
+    abstract: |-
+      I will discuss recent work with An and Drummond-Cole showing that the homology of configuration spaces of graphs exhibits eventual polynomial growth, an analogue of classical homological and representation stability results for manifolds. We compute the degree of this polynomial in terms of an elementary connectivity invariant, in particular verifying an upper bound conjectured by Ramos. Along the way, we uncover a new “edge stabilization” mechanism and a family of spectral sequences arising from a small chain model first introduced by Swiatkowski.
+
+  - date: 2019-02-01
+    time: '1:30–2:30'
+    title: 'The Taylor tower for the space of knots and additive finite-type knot invariants'
+    speaker: 'Robin Koytcheff'
+    affiliation: 'UL Lafayette'
+    abstract: |-
+      Any space of embeddings has a sequence of Taylor approximations which comes from Goodwillie–Weiss functor calculus. In joint work with Budney, Conant, and Sinha, we studied this Taylor tower for the space of long knots in 3-space and showed that it is an additive finite-type (a.k.a. Vassiliev) invariant. Our result suggests that the tower could be a universal finite-type invariant over the integers. We will discuss a multiplicative structure on the tower which is compatible with stacking long knots and which was a key ingredient in our work.
+
+  - date: 2019-02-08
+    title: 'Manifold calculus of functors'
+    speaker: 'Paul Arnaud Songhafouo Tsopméné'
+    affiliation: 'University of Regina'
+    abstract: |-
+      Manifold calculus, due to Goodwillie and Weiss, goes back to around 1999. It is concerned with the study of functors from the poset O(M) of open subsets of a manifold M to the category of topological spaces. Manifold calculus has been used by many authors to understand the topology of a variety of embedding spaces. This talk will go over three things. First I will explain the concept of manifold calculus by highlighting some analogies with the ordinary calculus. Next I will present a combinatorial model for manifold calculus. Lastly, if time permits, I will say few words about the classification of homogeneous functors from O(M) into any (simplicial) model category.
+
+  - date: 2019-02-15
+    title: 'Configuration spaces as weak operads, II'
+    speaker: 'Philip Hackney'
+    affiliation: 'UL Lafayette'
+    abstract: |-
+      Last October, Robin Koytcheff showed us how one can compactify configuration spaces to yield an $E_n$ operad. The goal of this talk (which is based on arXiv:1707.05027) is to explain how configuration spaces can be considered directly as (a part of) an "operad up-to-homotopy."
+
+  - date: 2019-02-22
+    title: 'Manifold calculus of functors for r-immersions'
+    speaker: 'Ismar Volić'
+    affiliation: 'Wellesley College'
+    abstract: |-
+      Manifold calculus of functors can be used for studying spaces of embeddings, including spaces of r-immersions, which are immersions where no more than r – 1 points are allowed to equal (embeddings are thus 2-immersions). I will give some background on manifold calculus of functors and then present some recent work on understanding the manifold calculus Taylor tower that approximates the space of r-immersions. Manifold calculus in this context supplies interesting connections to combinatorial topology, such as the structure of certain subspace arrangements as well as Tverberg-like problems, so some time will be devoted to these topics. This is joint work with Franjo Šarčević.
+
+  - date: 2019-03-08
+    title: 'Configuration spaces as weak operads, III'
+    speaker: 'Philip Hackney'
+    affiliation: 'UL Lafayette'
+    abstract: |-
+      The goal of this talk is to explain how configuration spaces can be considered directly as (a part of) an "operad up-to-homotopy."
+
+  - date: 2019-03-22
+    title: 'Spaces of diffeomorphisms and spaces of knots'
+    speaker: 'Robin Koytcheff'
+    affiliation: 'UL Lafayette'
+    abstract: |-
+      I will discuss results on spaces of diffeomorphisms of low-dimensional manifolds and how these can be used to deduce results about spaces of knots.
+
+  - date: 2019-03-29
+    title: 'Spaces of diffeomorphisms and spaces of knots, part II'
+    speaker: 'Robin Koytcheff'
+    affiliation: 'UL Lafayette'
+    abstract: |-
+      Last week, I surveyed results on diffeomorphisms of disks and spheres, and I explained how the (3-dimensional) Smale Conjecture shows that the space of long unknots is contractible. This week, I will discuss how it can be used to calculate homotopy types of spaces of some more interesting knots.
+
+  - date: 2019-04-26
+    title: 'A Model For $S^{-g}$'
+    speaker: 'Thomas Credeur'
+    affiliation: 'UL Lafayette'
+    abstract: |-
+      For a fixed prime p, it is well known that the K(n)-local Spanier-Whitehead dual of the nth Morava E-theory, $E_n$, is equivalent to the $-n^2$ suspension of $E_n$. This equivalence is equivariant with respect to the action of the Morava stabilizer group in the homotopy category, but is not equivariant at the point-set level. More recent work of Beaudry, Goerss, Hopkins, and Stojanoska has introduced a "dualizing spectrum" $S^{-g}$, which has the property that the K(n)-local dual of $E_n$ is equivariantly equivalent to $S^{-g} \wedge E_n$. In this talk we give a model for the spectrum $S^{-g}$, and show that the smash product of $E_n$ with this model is equivalent to the $-n^2$ suspension of $E_n$.

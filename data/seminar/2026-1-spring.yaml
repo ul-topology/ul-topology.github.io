@@ -1,0 +1,13 @@
+term: Spring
+year: 2026
+source: 'math.louisiana.edu/node/97 (Topology Seminar), Wayback Machine capture of 2026-01-21'
+meeting: '1:00–2:00 on Fridays in 208 Maxim Doucet Hall or on Zoom'
+contact: 'Robin Koytcheff'
+entries:
+  - date: 2026-01-23
+    time: '2:00–3:00'
+    title: 'From Khovanov homology to its stable homotopy refinement'
+    speaker: 'Nilangshu Bhattacharyya'
+    affiliation: 'LSU'
+    abstract: |-
+      Khovanov homology assigns a knot or a link to a bigraded homology theory that categorifies the Jones polynomial. It has concrete applications, for instance Rasmussen’s s-invariant, extracted from Lee’s deformation, which gives a lower bound on the smooth slice genus. At the same time, while the theory is very combinatorial and closely tied to the representation theory of Uq(sl2), it can be hard to see the underlying geometric picture directly from the homology groups. The stable homotopy refinement, introduced by Lipshitz and Sarkar, upgrades Khovanov homology to a space level invariant: a spectrum whose cohomology recovers Khovanov homology while supporting additional structure that is invisible in homology. In this talk, I will start with the construction of Khovanov homology and then gradually move toward its stable homotopy refinement. My work uses this viewpoint to build and study stable homotopy types beyond classical links, including planar trivalent graphs with perfect matchings, and to connect these refinements with themes from contact geometry and Floer theoretic settings.

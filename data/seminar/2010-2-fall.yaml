@@ -1,0 +1,43 @@
+term: Fall
+year: 2010
+source: 'math.louisiana.edu/node/156 (Topology Seminar Archive), saved 2026-12-07'
+entries:
+  - date: 2010-09-17
+    title: 'Knotted surfaces'
+    speaker: 'Maciej Niebrzydowski'
+
+  - date: 2010-09-24
+    title: 'Knotted surfaces, part 2'
+    speaker: 'Maciej Niebrzydowski'
+
+  - date: 2010-10-08
+    title: 'A Tale of Six Atriodic Continua, Part 1'
+    speaker: 'Thelma West'
+
+  - date: 2010-10-15
+    note: 'No seminar this week due to the Roeling Conference.'
+
+  - date: 2010-10-22
+    title: 'A Tale of Six Atriodic Continua, Part 2'
+    speaker: 'Thelma West'
+
+  - date: 2010-10-29
+    note: 'postponed'
+
+  - date: 2010-11-05
+    title: 'Introduction to inverse limits'
+    speaker: 'Thelma West'
+
+  - date: 2010-11-12
+    title: 'Quantum Schubert Calculus'
+    speaker: 'Leonardo Mihalcea'
+    abstract: |-
+      This will be a gentle introduction to main definitions and ideas of Schubert Calculus and its "quantum" version for Grassmannians.
+
+  - date: 2010-11-19
+    title: 'An introduction to model categories'
+    speaker: 'Daniel Davis'
+
+  - date: 2010-12-03
+    title: 'An introduction to model categories, part 2'
+    speaker: 'Daniel Davis'

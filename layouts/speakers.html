@@ -1,0 +1,36 @@
+{{ define "main" }}
+<h1>Speakers</h1>
+{{- $aliases := hugo.Data.speakers.aliases -}}
+{{- $sortkeys := hugo.Data.speakers.sort -}}
+{{- $rows := slice -}}
+{{- range $key, $sem := hugo.Data.seminar -}}
+  {{- $start := cond (eq $sem.term "Fall") (int $sem.year) (sub (int $sem.year) 1) -}}
+  {{- $slug := printf "%d-%s" $start (substr (string (add $start 1)) 2) -}}
+  {{- $seen := newScratch -}}
+  {{- range $sem.entries -}}
+    {{- $iso := (time.AsTime .date).Format "2006-01-02" -}}
+    {{- $n := $seen.Get $iso | default 0 -}}
+    {{- $seen.Set $iso (add $n 1) -}}
+    {{- $id := cond (eq $n 0) $iso (printf "%s-%d" $iso (add $n 1)) -}}
+    {{- if and .speaker .title -}}
+      {{- $name := index $aliases .speaker | default .speaker -}}
+      {{- $words := split $name " " -}}
+      {{- $k := index $sortkeys $name | default (lower (index $words (sub (len $words) 1))) -}}
+      {{- $rows = $rows | append (dict
+            "key" (printf "%s|%s|%s" $k $name $iso)
+            "name" $name "date" .date "title" .title
+            "url" (printf "seminar/%s/#%s" $slug $id)) -}}
+    {{- end -}}
+  {{- end -}}
+{{- end -}}
+{{- $prev := "" }}
+<dl class="speakers">
+{{- range sort $rows "key" }}
+  {{- if ne .name $prev }}
+  <dt>{{ .name }}</dt>
+  {{- $prev = .name }}
+  {{- end }}
+  <dd><a href="{{ .url | relURL }}">{{ (time.AsTime .date).Format "2 Jan 2006" }}</a> <span>{{ partial "title.html" .title }}</span></dd>
+{{- end }}
+</dl>
+{{ end }}
