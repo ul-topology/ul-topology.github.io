@@ -9,6 +9,7 @@ organizers:
 sources:
   - 'math.louisiana.edu/node/158 (Roeling Conference Archive), Wayback Machine capture of 2026-04-13'
   - 'anisette.ucs.louisiana.edu/Academic/Sciences/MATH/roelingconf.html, Wayback Machine capture of 2014-06-04'
+  - 'Titles and Abstracts booklet of the conference (PDF dated 4 November 2013), for the abstracts'
 talks:
   - date: 2013-11-08
     time: '1:30–2:20'
@@ -16,6 +17,8 @@ talks:
     affiliation: 'Loyola University New Orleans'
     kind: 'main'
     title: 'Homotopy spheres'
+    abstract: |-
+      Since John Milnor's discovery of exotic differentiable structures on the topological 7-dimensional sphere, homotopy spheres have been an important subject of investigation in algebraic and differentiable topology. This talk emphasizes both the existence and embedding problems for homotopy spheres. We present a partial solution to the existence problem posed by Milnor in his recent article in the August, 2011, issue of the Notices of the AMS. We also present a solution to the problem of best possible differentiable embeddings of homotopy spheres into Euclidean spaces with trivial normal bundles.
 
   - date: 2013-11-08
     time: '2:35–3:25'
@@ -23,6 +26,8 @@ talks:
     affiliation: 'Osaka City University'
     kind: 'main'
     title: 'A chart description of simple or regular surface braids'
+    abstract: |-
+      A surface braid is a 2-dimensional generalization of a braid. It is described by a 1-parameter family of braids, called a motion picture, or described by a 2-parameter family of points in a disk. As any classical link can be presented by the closure of a braid, that is known as Alexander's theorem, any surface link in 4-space can be presented by the closure of a (simple) surface braid. An analogous result to Markov's theorem is also valid in this dimension. For simple surface braids, a method of describing them by using graphics in a disk, called charts. In this talk, we first explain the motion picture method, and the chart description method for simple surface braids. And then we generalize them for describing surface braids, which are regular but not necessarily simple.
 
   - date: 2013-11-08
     time: '3:40–4:30'
@@ -30,6 +35,8 @@ talks:
     affiliation: 'University of Washington'
     kind: 'main'
     title: 'Higher multiplicative structures on small ring spectra'
+    abstract: |-
+      Let $X$ be a finite spectrum of type $n$ and $f$ a $v_n$ self-map on $X$. If $X$ is a ring spectrum with additional (finite) multiplicative structure, we give an approach to proving that there exists an $M$ such that the cofiber of any iterate of $f^M$ has such a multiplicative structure extending that on $X$. This is work in progress.
 
   - date: 2013-11-08
     time: '4:45–5:35'
@@ -37,6 +44,12 @@ talks:
     affiliation: 'University of South Alabama'
     kind: 'main'
     title: 'Knotted foams, their isotopy moves, and invariants'
+    abstract: |-
+      Knotted 2-foams in 4-space are to knotted surfaces as knotted trivalent graphs are to classical knots and links. More generally, an $n$-foam is a compact topological space that is locally modeled upon a space $Y^n$ which is constructed from the first barycentric subdivision of the $(n+1)$-simplex: the space $Y1$ is a neighborhood of a trivalent vertex at the barycenter of a triangle; the space $Y2$ is obtained by coning four copies of $Y1$ (appearing in the triangular faces of the tetrahedron) to the barycenter of the tetrahedron. Thus a 2-foam has edges along which three faces converge, and it may have vertices that are incident to six edges and four faces.
+
+      In this talk, I will demonstrate the Reidemeister/Roseman moves for 2-foams. I will give some surprising constructions of non-trivial foams. I will discuss colorings invariants of foams, and I will discuss cocycle invariants.
+
+      The talk builds on two collaborations. One is with former master's student Seung Yeop Yang. The other is with Atsushi Ishii and Masahico Saito.
 
   - date: 2013-11-09
     time: '8:30–9:10'
@@ -44,6 +57,8 @@ talks:
     affiliation: 'Claremont McKenna College'
     kind: 'main'
     title: 'Augmented biracks and their homology'
+    abstract: |-
+      We introduce a new homology theory for augmented biracks, generalizing the previously studied cases of Yang-Baxter homology, quandle homology, and N-reduced rack homology. The new homology theory yields cocycle invariants generalizing quandle 2-cocycle invariants.
 
   - date: 2013-11-09
     time: '9:20–10:10'
@@ -51,6 +66,8 @@ talks:
     affiliation: 'Wayne State University'
     kind: 'main'
     title: 'Idempotents, localizations and Picard groups of A(1)-modules'
+    abstract: |-
+      We analyze the stable isomorphism type of polynomial rings as modules over the subalgebra $A(1) = \langle Sq1, Sq2 \rangle$ of the Steenrod algebra. Since they are $Q1$-local, we do this by studying the $Qi$-local subcategories and the associated localizations. The periodicity exhibited by such modules reduces the calculation to one that is finite. We show that these are the only localizations which preserve tensor products, by first computing the Picard groups of these subcategories and using them to determine all idempotents in the stable category of bounded-below $A(1)$-modules. We show that the Picard groups of the whole category are detected in the local Picard groups, and show that every bounded-below $A(1)$-module is uniquely expressible as an extension of a $Q0$-local module by a $Q1$-local module, up to stable equivalence.
 
   - date: 2013-11-09
     time: '10:20–11:00'
@@ -58,6 +75,8 @@ talks:
     affiliation: 'North Carolina State University'
     kind: 'main'
     title: 'Categorification: chromatic homology and graph configuration spaces'
+    abstract: |-
+      We introduce the notion of categorification in graph theory and discuss the proof of a conjecture due to M. Khovanov relating the algebraic and topological categorification of the chromatic polynomial. In particular, we show that there is a spectral sequence whose $E_1$ term is given by the graph homology that converges to the homology of the graph configuration space. Bendersky and Gitler, who also conjectured that the differentials of the spectral sequence are, in a way, determined by the Massey products, gave the proof in case of complete graphs. Felix and Thomas proved this conjecture for the complete graph on four vertices. We prove this conjecture in the more general graph setting and state some open questions about the spectral sequence. This work is joint with Baranovsky.
 
   - date: 2013-11-09
     time: '11:10–11:50'
@@ -65,6 +84,10 @@ talks:
     affiliation: 'Georgia State University'
     kind: 'main'
     title: 'Topological fundamental groups and open subgroup theorems'
+    abstract: |-
+      Classical covering theory provides short proofs of a number of important subgroup theorems such as the Nielsen-Schreier (subgroups of free groups are free) and Kurosh Theorems (decomposition of subgroup of free products). Analogous statements in the category of topological groups are false for closed subgroups and have long remained elusive for open subgroups.
+
+      Using a topological version of the fundamental group and generalized covering maps, called semicovering maps, we prove the open subgroup analogues of these classical algebraic theorems in full generality. We can also address topological properties which do not arise in the discrete setting. For instance, the subtle distinction between classical covering maps and R.H. Fox's overlays is intimately related to whether or not a given subgroup has an open core, i.e. contains an open normal subgroup.
 
   - date: 2013-11-09
     time: '1:30–2:10'
@@ -72,6 +95,8 @@ talks:
     affiliation: 'Nagoya City University'
     kind: 'main'
     title: 'Partial writhes of a twisted knot'
+    abstract: |-
+      S. Satoh and K. Taniguchi introduced a series of numerical invariants of a virtual knot, called $n$-writhes. They induce the odd writhe defined by L. Kauffman, and the index polynomial defined by Y. Im, K. Lee and Y. Lee and A. Henrich. In this talk, we discuss a generalization of them to a twisted knot. We define a series of numerical invariants, called partial writhes.
 
   - date: 2013-11-09
     time: '2:20–3:10'
@@ -79,6 +104,8 @@ talks:
     affiliation: 'Okayama University'
     kind: 'main'
     title: 'Comparison of power operations in Morava E-theories'
+    abstract: |-
+      We are going to discuss power operations in Morava $E$-theories of different heights. We show that a module over the algebra of power operations of height $(n+1)$ has a structure of a module over the algebra of power operations of height $n$ after some extension of scalars. Using this, we show that the height $n$ Morava $E$-theory of a finite complex with power operations can be recovered from the height $(n+1)$ Morava $E$-theory with power operations.
 
   - date: 2013-11-09
     time: '3:20–4:10'
@@ -86,6 +113,8 @@ talks:
     affiliation: 'University of South Florida'
     kind: 'main'
     title: 'Genus ranges of four-regular rigid vertex graphs'
+    abstract: |-
+      The genus range of a graph is the set of values of genera over all surfaces into which the given graph is embedded cellularly (where the complement consists of open disks). We study the genus ranges of graphs with four-valent rigid vertices and a single transverse component, when surfaces are orientable and the rigidity of vertices is preserved in embeddings. The genus ranges are shown to be sets of consecutive integers. Among consecutive integers satisfying the Euler characteristic formula, we investigate which sets can be, or cannot be, realized as genus ranges. Computer calculations are presented, and problems, conjectures are discussed. This is a joint work with Dorothy Buck, Egor Dolzhenko, Natasha Jonoska, and Karin Valencia.
 
   - date: 2013-11-09
     time: '4:20–4:35'
@@ -93,6 +122,8 @@ talks:
     affiliation: 'Valdosta State University'
     kind: 'short'
     title: 'Bott periodicity in the hit problem'
+    abstract: |-
+      The "Hit Problem," a thirty-year-old open problem in algebraic topology, is to determine a minimal generating set for the polynomial ring $P_n = \mathbb{F}_2[t_1, t_2, \ldots, t_n]$ as a module under the action of the mod-2 Steenrod algebra $\mathcal{A}$ (here, $\mathcal{A}$ acts on $P_n$ through the identification of $P_n$ with the cohomology of products of $n$ infinite projective spaces). Despite much progress, the answer is only known for $n$ up to 4. I use a recent result of Robert Bruner concerning periodicity within the $\mathcal{A}(1)$-module structure of $P_n$ to obtain precise results about the "$\mathcal{A}(1)$-Hit Problem," thereby providing some partial insight and a plan of attack for the more general $\mathcal{A}$-Hit Problem.
 
   - date: 2013-11-09
     time: '4:42–4:57'
@@ -100,6 +131,8 @@ talks:
     affiliation: 'University of Texas at Dallas'
     kind: 'short'
     title: 'Kauffman states of generalized crossing'
+    abstract: |-
+      An $n \times m$ generalized crossing $D_{n,m}$ is an $(n+m)$ tangle, in which $n$ strands are placed above $m$ strands. We consider a problem of finding an explicit formula for Kauffman bracket states sum of $D_{n,m}$. In particular, we determine the number of $n+m$ Catalan states that do not appear as the Kauffman states of the generalized crossing, and we find necessary and sufficient condition for the Catalan tangle to be obtained as a Kauffman state of $D_{n,m}$.
 
   - date: 2013-11-09
     time: '5:04–5:19'
@@ -107,6 +140,8 @@ talks:
     affiliation: 'Louisiana State University'
     kind: 'short'
     title: 'Stable concordance genus'
+    abstract: |-
+      The concordance genus of a knot is the least three-genus of a knot concordant to the knot. The concordance genus is bounded below by the four-genus (or slice genus), and bounded above by the three-genus. This makes the concordance genus a valuable tool to describe the difference between these invariants. In simple cases the concordance genus is not difficult to calculate, since there are a variety of algebraic tools that give bounds for the concordance genus. Unfortunately, as the crossing number increases, it becomes increasingly difficult to find concordances. The stable concordance genus, which we will discuss in this talk, describes the behavior of the concordance genus of a given knot under connect sum. We will briefly define the invariant, give some examples of calculations, and discuss applications to the study of concordance.
     slides: 'https://web02.gonzaga.edu/faculty/kearney/talks/ULL2013.pdf'
 
   - date: 2013-11-09
@@ -115,6 +150,8 @@ talks:
     affiliation: 'Southeast Missouri State University'
     kind: 'short'
     title: 'Orthogonal calculus and O(n)-spectra'
+    abstract: |-
+      In the orthogonal calculus of Weiss, homogeneous functors are classified up to homotopy by $O(n)$-spectra. In this talk we will discuss how restating the classification theorem via a Quillen equivalence, between localizations of the projective structure and non-standard models of $O(n)$-spectra, clarifies the role of equivariance within the theory.
 
   - date: 2013-11-09
     time: '5:48–6:03'
@@ -122,6 +159,8 @@ talks:
     affiliation: 'George Washington University'
     kind: 'short'
     title: 'Homology of a small category with functor coefficients: motivation and examples'
+    abstract: |-
+      This talk will be an introduction of our joint work with Jozef H. Przytycki on homology of a small category with functor coefficients. I will start from the general definition and explain the motivation of our theory from homology of an abstract simplicial complex. I will also show that, as an example, Khovanov homology can be realized as homology of a small category with coefficients in a functor onto the category of $Z[X]/X^2$-modules.
 
   - date: 2013-11-10
     time: '8:30–9:10'
@@ -129,6 +168,8 @@ talks:
     affiliation: 'University of Texas at Dallas'
     kind: 'main'
     title: 'Kauffman bracket skein module of $S^1$-bundle over 2-punctured disk'
+    abstract: |-
+      Kauffman bracket skein modules ($KBSM$) are invariants of 3-manifolds introduced by J. Przytycki and V. Turaev, and they provide sound algebraic structures for studying knot theory in 3-manifolds. The algebraic structure of $KBSM$ was found for large classes of 3-dimensional manifolds (for instance $I$-bundles over surfaces, lens spaces, complement of the torus knot of type $(k,2)$, etc.). For links in the $S^1$-bundle over an orientable surface $F$, we introduce diagrams and Reidemeister moves. Using these diagrams we compute $KBSM$ for $F_{0,3} \times S^1$, where $F_{0,3}$ denotes a 2-punctured disk and, in particular, we show that the module is free.
 
   - date: 2013-11-10
     time: '9:20–10:10'
@@ -136,6 +177,8 @@ talks:
     affiliation: 'George Washington University, UG, and UMCP'
     kind: 'main'
     title: 'Cocycle invariants of codimension 2 embeddings of manifolds'
+    abstract: |-
+      We consider the classical problem of a position of $n$-dimensional manifold $M$ in $R^{n+2}$. We show that we can define the fundamental $(n+1)$-cycle and the shadow fundamental $(n+2)$-cycle for a fundamental quandle of a knotting $M$ to $R^{n+2}$. In particular, we show that for any fixed quandle, quandle coloring, and shadow quandle coloring, of a diagram of $M$ embedded in $R^{n+2}$ we have $(n+1)$- and $(n+2)$-(co)cycle invariants (i.e. invariant under Roseman moves). We speculate on a similar construction for general Yang-Baxter operators. This is a joint work with Witold Rosicki (University of Gdansk).
 
   - date: 2013-11-10
     time: '10:20–11:10'
@@ -143,6 +186,8 @@ talks:
     affiliation: 'MIT'
     kind: 'main'
     title: 'Multiplicative structures on K-theory and a Barratt-Priddy-Quillen Theorem'
+    abstract: |-
+      Algebraic $K$-theory is a multiplicative and additive invariant of certain homotopy theories. In fact, among all these invariants, algebraic $K$-theory enjoys the same universal property as $\mathbb{Z}$ does among rings or the sphere spectrum does among $E_\infty$ ring spectra. We show how this observation, when combined with purely formal considerations, yields a new proof of a very general form of the Barratt-Priddy-Quillen Theorem.
 
   - date: 2013-11-10
     time: '11:20–12:00'
@@ -150,4 +195,12 @@ talks:
     affiliation: 'Wayne State University'
     kind: 'main'
     title: 'Arithmetic classification of finite odd-primary E(1)-local spectra'
+    abstract: |-
+      Let $p$ be an odd prime and let $E(1)$ be $p$-primary height 1 Johnson-Wilson homology.
+
+      1. We produce a totally explicit classification of all $E(1)$-local stable homotopy types of finite CW-complexes. This classification has some advantages over Bousfield's, for example, letting us get the rest of the results we describe in this talk. We then run the $E(1)$-local Adams-Novikov spectral sequence for each of these stable homotopy types to compute the $E(1)$-local stable homotopy groups of all finite CW-complexes.
+
+      2. We use the above classification together with the theory of $F$-crystals to associate, to each finite CW-complex, a filtered $p$-adic Galois representation, that is, a filtered finitely generated $\mathbb{Z}_p$-module equipped with an action by the absolute Galois group of $\mathbb{Q}_p$. We then show that the $E(1)$-local stable homotopy type of the CW-complex can be recovered from the filtered Galois representation, and we demonstrate a kind of Lefschetz fixed-point counting argument which counts orders of the $E(1)$-local stable homotopy groups of the CW-complex and describes them in terms of denominators of special values of a zeta-function we associate to the filtered Galois representation. Among other things we obtain a generalization, to arbitrary $E(1)$-local homotopy types of finite spectra, of Adams' description of the orders of im $J$ in terms of special values of the Riemann zeta-function. We will try to argue that our results should be thought of as a kind of topological Artin reciprocity.
+
+      3. If there's time remaining, we demonstrate some work in progress: using the above to prove the $E(1)$-local generating hypothesis; and our results at heights 2 and 4 which are still in progress.
     slides: 'https://userweb.ucs.louisiana.edu/~dxd0799/arithmetic_e1_talk_1.pdf'
